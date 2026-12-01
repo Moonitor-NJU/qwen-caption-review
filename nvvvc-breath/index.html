@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>呼吸 · 五模型 VC 对照</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #182b24; background: #f5f7f6; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 850px; margin: auto; padding: 28px 18px; }
+    a { color: #19664e; text-underline-offset: .2em; }
+    header { margin-bottom: 20px; border-bottom: 2px solid #2c765b; padding-bottom: 15px; }
+    h1 { margin: 8px 0 0; font-size: 26px; }
+    h2 { margin: 18px 0 6px; font-size: 18px; }
+    p { margin: 4px 0; }
+    .track { display: grid; grid-template-columns: 168px minmax(0, 1fr); align-items: center; gap: 10px; border-top: 1px solid #ccd7d2; padding: 8px 0; }
+    audio { display: block; width: 100%; height: 44px; }
+    small, footer, .meta { color: #465b52; font-size: 14px; }
+    small { margin-left: 6px; white-space: nowrap; }
+    footer { margin-top: 18px; padding-top: 12px; border-top: 1px solid #ccd7d2; }
+    @media (max-width: 520px) { main { padding: 20px 14px; } .track { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <a href="../nvvvc-full-audition-18/#s7">全类别试听</a>
+    <h1>呼吸 · 五模型 VC 对照</h1>
+    <p class="meta">语音＋NV · 同一段原音 · 同一条目标参考</p>
+  </header>
+  <section aria-labelledby="inputs">
+    <h2 id="inputs">转换输入</h2>
+    <div class="track"><span>原音 <small>5.00 秒</small></span><audio controls preload="none" aria-label="原音" src="../nvvvc-full-audition-18/audio/07-source.mp3"></audio></div>
+    <div class="track"><span>目标参考 <small>13.02 秒</small></span><audio controls preload="none" aria-label="目标参考" src="../nvvvc-full-audition-18/audio/07-reference.mp3"></audio></div>
+  </section>
+  <section aria-labelledby="outputs">
+    <h2 id="outputs">五个模型的转换结果</h2>
+    <div class="track"><span>Seed-VC V2 <small>4.99 秒</small></span><audio controls preload="none" aria-label="Seed-VC V2" src="../nvvvc-full-audition-18/audio/07-seedvc.mp3"></audio></div>
+    <div class="track"><span>ChatterboxVC <small>5.00 秒</small></span><audio controls preload="none" aria-label="ChatterboxVC" src="../nvvvc-full-audition-18/audio/07-chatterbox.mp3"></audio></div>
+    <div class="track"><span>CosyVoice3 VC <small>5.04 秒</small></span><audio controls preload="none" aria-label="CosyVoice3 VC" src="../nvvvc-full-audition-18/audio/07-cosyvoice.mp3"></audio></div>
+    <div class="track"><span>X-VC <small>5.04 秒</small></span><audio controls preload="none" aria-label="X-VC" src="../nvvvc-full-audition-18/audio/07-xvc.mp3"></audio></div>
+    <div class="track"><span>RefVC <small>4.98 秒</small></span><audio controls preload="none" aria-label="RefVC" src="../nvvvc-full-audition-18/audio/07-refvc.mp3"></audio></div>
+  </section>
+  <footer>
+    <p>原音：<a href="https://huggingface.co/datasets/maimai11/MNV_17">MNV-17</a>（<a href="https://www.apache.org/licenses/LICENSE-2.0">Apache-2.0</a>）。目标参考：<a href="https://github.com/facebookresearch/ears_dataset">EARS（Richter et al.）</a>（<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>）。</p>
+    <p>非商业研究试听。原音与参考仅转码为 MP3，未裁剪或加增益；模型输出经语音转换及 MP3 转码。</p>
+  </footer>
+</main>
+<script>
+  const players = document.querySelectorAll('audio');
+  document.addEventListener('play', event => {
+    if (event.target.tagName === 'AUDIO') {
+      for (const player of players) if (player !== event.target) player.pause();
+    }
+  }, true);
+</script>
+</body>
+</html>
