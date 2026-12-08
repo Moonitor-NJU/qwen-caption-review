@@ -3,18 +3,19 @@
   "reference_speaker": "SSB0736",
   "reference": {
     "wav": "audio/reference_SSB0736.wav",
-    "preview": "audio/reference_SSB0736.mp3",
+    "preview": "audio/reference_SSB0736.mp3?v=f61f8fd15b82",
     "duration": 6.362,
     "sample_rate": 44100,
     "channels": 1,
     "peak": 0.338165283203125,
     "preview_gain": 1,
+    "preview_sha256": "f61f8fd15b82a5cae2d64614ee5f1509ea042324c1607f78150f8a8209ee3d60",
     "sha256": "814de6b824c02dfca17669d35ca2e6394577ec61d934fcaaa9256b2f675dfb1b"
   },
   "model_counts": {
     "chatterbox": 24,
-    "seedvc": 0,
-    "cosyvoice": 0
+    "seedvc": 24,
+    "cosyvoice": 24
   },
   "samples": [
     {
@@ -28,29 +29,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0926_original.wav",
-        "preview": "audio/TRACK1_zh_0926_original.mp3",
+        "preview": "audio/TRACK1_zh_0926_original.mp3?v=71d4fe46f160",
         "duration": 14.42,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.523193359375,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "71d4fe46f160a5573bb748a406683205749fc07df1ca006b3b5e2f79643f26ff",
         "sha256": "904fe9dc17ab40bd302ae0ea6f16804560e7f4eeb159792b598665de8544d5aa"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0926_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0926_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0926_chatterbox.mp3?v=ec921ad19272",
           "duration": 14.44,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.19496525824069977,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "ec921ad19272d9878c0cce2163996f8d4bc01a93fd870d64b1f996fb20455b3d",
           "sha256": "2b1f1e90068c05827dcfbb65a4e4ff60d941a7e4d9757abd37fac2752a7e0483",
           "inference_seconds": 5.227,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0926_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0926_seedvc.mp3?v=2c76b1d86205",
+          "duration": 14.42,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "2c76b1d86205ea0b6544c6f803af5f38665caab1770599ee044e22915b1276fa",
+          "sha256": "aacdf3b26a01343b2b8d3f842683df7be5841d3a5f80b35700261f94ed14c739",
+          "inference_seconds": 30.052,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0926_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0926_cosyvoice.mp3?v=6dbfeb14b222",
+          "duration": 14.44,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.42122718691825867,
+          "preview_gain": 0.9,
+          "preview_sha256": "6dbfeb14b2220765a032a3d9fa7501a2a40ef0616d8628d04c73fa20059df524",
+          "sha256": "9f8c09f61d83b3eb09d635f94db19b2adf3b7a2bb3fe9a14226e5c9b05f192ed",
+          "inference_seconds": 25.053,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -66,29 +107,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0267_original.wav",
-        "preview": "audio/TRACK1_en_0267_original.mp3",
+        "preview": "audio/TRACK1_en_0267_original.mp3?v=24acd8ee0455",
         "duration": 10.866,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.25457763671875,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "24acd8ee04551369b8ba4411c4ea10964500debee7433cccfa48a6d0539364a0",
         "sha256": "a9aa67a173924fb9e998d563b2846c8913c4d38f0d0e1f23042c3f6e9a474486"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0267_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0267_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0267_chatterbox.mp3?v=88082acc4c4e",
           "duration": 10.88,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.532593846321106,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "88082acc4c4ef6dfea4ad4f4c8ce93ff63e29e461e321cec3fd8959ab2cef550",
           "sha256": "58f9fe80f1915012d44da9f678f3ae92f8ca336dd882ae6debc713a05f3cbb09",
           "inference_seconds": 1.538,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0267_seedvc.wav",
+          "preview": "audio/TRACK1_en_0267_seedvc.mp3?v=c3ba766219e8",
+          "duration": 10.855,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "c3ba766219e83c24d5d766b128cc3178defb2162ce99d215470e9decd01ed1bd",
+          "sha256": "3d9894e48541dcc35b36453078967d4bb201b12f9d3bdcd6715a4122672d73fb",
+          "inference_seconds": 8.766,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0267_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0267_cosyvoice.mp3?v=384c65f6cba7",
+          "duration": 10.88,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.9,
+          "preview_sha256": "384c65f6cba74f14c92fcac5a529048f3b52df7991bea8289b4dd12ae4573c84",
+          "sha256": "5390ee4b655550223769d3ec1501e648a94548432319527effb05419fc72df7e",
+          "inference_seconds": 6.187,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -102,29 +183,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0899_original.wav",
-        "preview": "audio/TRACK1_zh_0899_original.mp3",
+        "preview": "audio/TRACK1_zh_0899_original.mp3?v=4fa786b2e345",
         "duration": 12.469,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.604583740234375,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "4fa786b2e3450ae3a557b4d591010f563b39ec698e98c1da138a0220ad1e00cc",
         "sha256": "46083f2c6822551c6ea618facf84e1142a8606df27256566144965fe7ff65665"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0899_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0899_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0899_chatterbox.mp3?v=cd04d567cdca",
           "duration": 12.48,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.310322105884552,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "cd04d567cdcaedad028edb6f4e63cdda62c228629661a24006745e6c51da8f6e",
           "sha256": "4830e9c550285bc8387878b61058dc219acc43fd04569051a12739e63bd488a7",
           "inference_seconds": 1.677,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0899_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0899_seedvc.mp3?v=2011e52dcf91",
+          "duration": 12.458,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "2011e52dcf9101599790acb62297152d073b764bc3bc5fbdef4ed0d0e0a96e30",
+          "sha256": "9cdb51acd300974fc9aeb95ca1a25f6efc36da3efc44d1304d27669c20a9134d",
+          "inference_seconds": 8.354,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0899_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0899_cosyvoice.mp3?v=f628134f42ef",
+          "duration": 12.48,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.3768843412399292,
+          "preview_gain": 0.9,
+          "preview_sha256": "f628134f42efcafef03fdf43ff80f049275bab3329781a1a6dd71edbfeac31f9",
+          "sha256": "c42cf58ff873864d9c35129fda6b0d4503532e31d2eb9068968765c4c0c99339",
+          "inference_seconds": 6.243,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -138,29 +259,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0696_original.wav",
-        "preview": "audio/TRACK1_en_0696_original.mp3",
+        "preview": "audio/TRACK1_en_0696_original.mp3?v=556921f6a978",
         "duration": 5.833,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.21563720703125,
         "preview_gain": 1.0,
+        "preview_sha256": "556921f6a9787e9b70deec5fdc5e7935e05edd764e48cfcba51e0bc40c16b882",
         "sha256": "bb90a0c7f6f2a4889c3da93ec7179e5fe33caca39b927e30d46dc5fa8035a157"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0696_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0696_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0696_chatterbox.mp3?v=be7bac6b4a64",
           "duration": 5.84,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.2025386542081833,
           "preview_gain": 1.0,
+          "preview_sha256": "be7bac6b4a64484ba94ece32cdc29607ad19748a96dc045a22f4d2c08bf34e4c",
           "sha256": "7a257f3e9f3fb79c97188ce4362b167f731697cd548cb7c2dc6ee22a495a40eb",
           "inference_seconds": 1.038,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0696_seedvc.wav",
+          "preview": "audio/TRACK1_en_0696_seedvc.mp3?v=75afd68238b8",
+          "duration": 5.828,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.8793525695800781,
+          "preview_gain": 1.0,
+          "preview_sha256": "75afd68238b8f030b8ffa478b5273880d610a31d47cf4dd725de430299d89eb4",
+          "sha256": "db72a361be040423a87666b095183a1bdaf3f4d1f0fa554d55d488d67997ed0a",
+          "inference_seconds": 4.8,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0696_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0696_cosyvoice.mp3?v=71dc9157b070",
+          "duration": 5.84,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.401956707239151,
+          "preview_gain": 1.0,
+          "preview_sha256": "71dc9157b070a97ba035d68d4feed43295738bcbbf890936af568a71b5375995",
+          "sha256": "41b569de3ec6a8dca6617732244f3c7857589127b141d44b8bc36e4cd3faf5e6",
+          "inference_seconds": 4.673,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -174,29 +335,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0441_original.wav",
-        "preview": "audio/TRACK1_zh_0441_original.mp3",
+        "preview": "audio/TRACK1_zh_0441_original.mp3?v=cb6f7770636d",
         "duration": 4.15,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.2623291015625,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9090909003335693,
+        "preview_sha256": "cb6f7770636d74e66037600683633bb667c0cf992dc7d2679f96d3104968e56d",
         "sha256": "d26c7bbd296ca35224c3b34164b13769c5486f23b31ce1ce8340fbe688a462b1"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0441_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0441_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0441_chatterbox.mp3?v=4a72405c2e5c",
           "duration": 4.16,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.648564338684082,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9090909003335693,
+          "preview_sha256": "4a72405c2e5c6f34b18302cdd8b3c5c016ad80af9067bb106ed77f9150a33c3a",
           "sha256": "f3c1932b695fe06b54935ca2e856cc1182e5f9a54a670b01910c867f63b38062",
           "inference_seconds": 0.875,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0441_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0441_seedvc.mp3?v=689dfdee6c21",
+          "duration": 4.145,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.7057692408561707,
+          "preview_gain": 0.9090909003335693,
+          "preview_sha256": "689dfdee6c21341913fc9439153c22bdbd21508655b353bfd330e66b5e6cbe05",
+          "sha256": "151b7e6df7502d41e5ec6f1c36ba9e3c1aed9d109a088f68e6173fcab725bb7d",
+          "inference_seconds": 3.972,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0441_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0441_cosyvoice.mp3?v=b1b42c7242e5",
+          "duration": 4.16,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.9090909003335693,
+          "preview_sha256": "b1b42c7242e59000859168f4eacbbba0bf013cb63b88f8d40cb455f0f9abba0b",
+          "sha256": "8e44d397185e7810ec7a629bb8771705eb91adffe68488f1bb3162809a6641cf",
+          "inference_seconds": 3.417,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -212,29 +413,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0764_original.wav",
-        "preview": "audio/TRACK1_en_0764_original.mp3",
+        "preview": "audio/TRACK1_en_0764_original.mp3?v=36321c0e07a5",
         "duration": 11.845,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.08966064453125,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "36321c0e07a5c1e65773304ae8fb6395010138b39d82128a4232c08f8651f57f",
         "sha256": "a0293a2abb46a64859be23c2b6732ffb007e4a19256e71e107e01137954e43a9"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0764_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0764_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0764_chatterbox.mp3?v=7cd557be63f0",
           "duration": 11.84,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.4480513036251068,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "7cd557be63f0635d0791a3ccf7b9aa4f68aa338553a6fa3d58e6e582e8489100",
           "sha256": "596316284ceff40ca9c8b04d00d16d63afd08c1ee6de4089743c153c5e41abe1",
           "inference_seconds": 1.656,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0764_seedvc.wav",
+          "preview": "audio/TRACK1_en_0764_seedvc.mp3?v=9c6f95acad9c",
+          "duration": 11.842,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "9c6f95acad9c6dbe8512f6e7ace08d3f7088a9b96e678cd6d7d9ae03c62beaa7",
+          "sha256": "fe06250938591c3f2400f58b35685d5864336642ec9fef7f937cfcc31ac4e450",
+          "inference_seconds": 8.123,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0764_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0764_cosyvoice.mp3?v=c6c4871c655e",
+          "duration": 11.84,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.8217435479164124,
+          "preview_gain": 0.9,
+          "preview_sha256": "c6c4871c655eb9d0ed7e47bae2195bd7446a13a4298155643963140f278ac772",
+          "sha256": "b420e34707b0a2e19f5c48dd427dabb7c2b43de2ec9a941df16df80eed535a40",
+          "inference_seconds": 6.129,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -248,29 +489,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0888_original.wav",
-        "preview": "audio/TRACK1_zh_0888_original.mp3",
+        "preview": "audio/TRACK1_zh_0888_original.mp3?v=d42b16caf720",
         "duration": 12.67,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.775238037109375,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "d42b16caf720896d4451586e254587a4fa1fceafedd641aa950a07cfe7f2578e",
         "sha256": "be27dcd31344dff0df0e77145e99867bdc0d1c76fe9fa3bbdb3276e76b82bf29"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0888_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0888_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0888_chatterbox.mp3?v=1fb4383ef5e6",
           "duration": 12.68,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.5179363489151001,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "1fb4383ef5e6a828e04cc3e6f0354ce0a762f77e2d3bba0f726b3516af2ae40e",
           "sha256": "51dddeca54b32908137ba47fac10c6dd27cf0f62fbb72feeda6e60029df4420a",
           "inference_seconds": 1.67,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0888_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0888_seedvc.mp3?v=d21d3273195c",
+          "duration": 12.666,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "d21d3273195cab839ac78a87df4961667c9a61c4f6fb4bfb1027b684ea3b79c9",
+          "sha256": "a9f06a4aec74dd5870de4f80093520b7f92e5041074c6bac92ea424c916e9e7d",
+          "inference_seconds": 8.44,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0888_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0888_cosyvoice.mp3?v=4a3c4cddd4ac",
+          "duration": 12.68,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.7080602645874023,
+          "preview_gain": 0.9,
+          "preview_sha256": "4a3c4cddd4ac276987a473096c77bbb1dca951fa8b35fc4d451ffc998072485c",
+          "sha256": "091823412fde82f44f60a61e22bc3a8126083fb9ee9cc3d0ad9e738cceb9adfc",
+          "inference_seconds": 6.137,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -284,29 +565,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0189_original.wav",
-        "preview": "audio/TRACK1_en_0189_original.mp3",
+        "preview": "audio/TRACK1_en_0189_original.mp3?v=ae0ba2b4984d",
         "duration": 9.84,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.094970703125,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "ae0ba2b4984d292d2b162f8b02e3b15c60e41e2e7d500cd7112488f45e504bb3",
         "sha256": "93d93cea8604fbbda808a64f4ef6876cd353c8d02019bd493f452672974b5d70"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0189_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0189_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0189_chatterbox.mp3?v=e6be47a949d9",
           "duration": 9.84,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.33646366000175476,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "e6be47a949d91ed24203c8da13993aed0096823ec1fce140547196164c095512",
           "sha256": "ec0c02430b4a25eabdb741365923f4b3033a43682643439903fd188a9ab3148b",
           "inference_seconds": 1.412,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0189_seedvc.wav",
+          "preview": "audio/TRACK1_en_0189_seedvc.mp3?v=933027cb6519",
+          "duration": 9.834,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "933027cb6519f08f71a46b3d851c6845e26239e303ba3ae50b3749a710b1c10a",
+          "sha256": "ce520deffce0c6803ad79773f4471cb6baf2488f757e0cc6fd4e38568ee48279",
+          "inference_seconds": 6.873,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0189_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0189_cosyvoice.mp3?v=7853ec1b8a6f",
+          "duration": 9.84,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.9,
+          "preview_sha256": "7853ec1b8a6f668f2268a19c3a7e67020fcf6ca9a3f00c285be067198967794c",
+          "sha256": "c3c7fc086912cf148ca9e87a8bf4dd6eff0e196814d009b02c6d708eb37e3160",
+          "inference_seconds": 5.148,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -320,29 +641,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0862_original.wav",
-        "preview": "audio/TRACK1_zh_0862_original.mp3",
+        "preview": "audio/TRACK1_zh_0862_original.mp3?v=f5fad935ce75",
         "duration": 4.32,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.394561767578125,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "f5fad935ce75ccc1cb689e51c849c2d664a28f0df1a3f4c0f8e4eb0356bce9b8",
         "sha256": "ec77173e1cee5ac9b8c1714a985c11b79ade6f966e4ed5eb5e39fb5c1a917f82"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0862_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0862_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0862_chatterbox.mp3?v=6c2a5758ebcf",
           "duration": 4.32,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.2552657127380371,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "6c2a5758ebcffb7b1162c386f0b44d4dae798c25ec57d7142428f4e2ea03d9c7",
           "sha256": "a990704cb504174102cb14a86e7711fdc63d5cc65d05491e31b0f3965156de16",
           "inference_seconds": 0.896,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0862_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0862_seedvc.mp3?v=d6d67fced79c",
+          "duration": 4.319,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "d6d67fced79c2f67a5bec51de48fa9d5093586862c3c48f0be6dcc64637f934c",
+          "sha256": "ef16d507db18796d3f4f9b352ab892ad025252a34f536144af92a90d2138da9c",
+          "inference_seconds": 3.983,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0862_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0862_cosyvoice.mp3?v=c9e2465418f4",
+          "duration": 4.32,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.47001901268959045,
+          "preview_gain": 0.9,
+          "preview_sha256": "c9e2465418f48b13bf622df47064ebd138f23e00afcaa33bc5d39969e8e8407e",
+          "sha256": "6533d1754a68d7ae0ff74b501de67392e3cc9f3cc50d4c8c97280e828f0de19e",
+          "inference_seconds": 3.64,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -356,29 +717,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0150_original.wav",
-        "preview": "audio/TRACK1_en_0150_original.mp3",
+        "preview": "audio/TRACK1_en_0150_original.mp3?v=2aad870c74e8",
         "duration": 6.042,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.15753173828125,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "2aad870c74e8449afa643eed8ff65c7e82e5c2a240180171d759c32941c87c15",
         "sha256": "2e951d084d3cc5b2f6f933e5697179db999d0709866994a2852ed9dc9388b67e"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0150_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0150_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0150_chatterbox.mp3?v=0d2cff3c57ab",
           "duration": 6.04,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.5916197896003723,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "0d2cff3c57aba66181b1711b878083023f566b2f86abc2aaa3a44683e3259901",
           "sha256": "73a54983121eeea16b3f6f7ff20e54473b6146e1837ec2bbaee68e654b47c987",
           "inference_seconds": 1.016,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0150_seedvc.wav",
+          "preview": "audio/TRACK1_en_0150_seedvc.mp3?v=d43ab0291558",
+          "duration": 6.037,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "d43ab029155825aab4e43ae6dd1a15142d8ac19c8d8e4632d9e76ea477a7522f",
+          "sha256": "25e80cf0fd45be4463680de675e1fc5a37cbc38bda8c2b54af7125ecf1b9903b",
+          "inference_seconds": 4.941,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0150_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0150_cosyvoice.mp3?v=82239356d972",
+          "duration": 6.04,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.7710442543029785,
+          "preview_gain": 0.9,
+          "preview_sha256": "82239356d972f4a0353749baa2bf501e85909e14743cdd207dae3c38d3817be3",
+          "sha256": "06b140280d514e0aaf931c56e28590296f177a84bd9871d0d5229473a9e3f1bd",
+          "inference_seconds": 3.852,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -392,29 +793,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0734_original.wav",
-        "preview": "audio/TRACK1_zh_0734_original.mp3",
+        "preview": "audio/TRACK1_zh_0734_original.mp3?v=25d1ad20afad",
         "duration": 10.88,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.553497314453125,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "25d1ad20afad911e3a338fa8fb332754b311088b95da4b85c853d8af6f06c90d",
         "sha256": "77a792682ed6468121488700c7e49d17ca55904b8f4b9cf377fd17379923de3b"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0734_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0734_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0734_chatterbox.mp3?v=8f285e83e46a",
           "duration": 10.88,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.3375852108001709,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "8f285e83e46aa58cc48aeba4e61958732efd6d4bf002731a70f6dd60466155e8",
           "sha256": "1cdbe209bc403b5a3bca6a86b65324e7135df264e01ee888d37ba57dcf82ffa4",
           "inference_seconds": 1.536,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0734_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0734_seedvc.mp3?v=a36fb5da441b",
+          "duration": 10.879,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "a36fb5da441b66da21fe358745ec7f9b65abcb3649f21ae26bb6c449575b79e0",
+          "sha256": "ff4ecb1d47b4829a75bb88970743a9a345ce882382453385d0aa236540b9a5e7",
+          "inference_seconds": 7.342,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0734_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0734_cosyvoice.mp3?v=bc169bd2ea02",
+          "duration": 10.88,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.7487210035324097,
+          "preview_gain": 0.9,
+          "preview_sha256": "bc169bd2ea02a75f20c72a1a25f2327cad4e3d789c693ea93f49039d3028ea7e",
+          "sha256": "16ef7b74cf89ae7e939b86188425a33e31b1b4b41df47490202bea4d382f4e02",
+          "inference_seconds": 5.507,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -428,29 +869,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0152_original.wav",
-        "preview": "audio/TRACK1_en_0152_original.mp3",
+        "preview": "audio/TRACK1_en_0152_original.mp3?v=44948da1caa7",
         "duration": 6.215,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.087921142578125,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "44948da1caa7c2f34cb9d38cb5d851060f453bf3c73de8f4985634a7b0e70138",
         "sha256": "de1a57125c0949f95482dde25a2e7dd88865a32baffce75ba79b96395cd8492e"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0152_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0152_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0152_chatterbox.mp3?v=887ab45101ac",
           "duration": 6.24,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.6641362905502319,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "887ab45101ac28b805c2fd215e29493be1d2910a6dfc2c6788d89f141a4c5a6a",
           "sha256": "dc72c5807c6f90d784a9a652782c1493bac5095cb2382ee70f42131ddff8750a",
           "inference_seconds": 1.05,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0152_seedvc.wav",
+          "preview": "audio/TRACK1_en_0152_seedvc.mp3?v=fffccf432c07",
+          "duration": 6.211,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "fffccf432c07c9fb86ca70ba69a69092ec3990680a24ebbd4da68d564bd2ed3b",
+          "sha256": "9b901e55b60afd1b5e9155bd0e4973faf79190759b105556cc36fddf9fdf82b7",
+          "inference_seconds": 4.999,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0152_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0152_cosyvoice.mp3?v=853eef782a6b",
+          "duration": 6.24,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9678781032562256,
+          "preview_gain": 0.9,
+          "preview_sha256": "853eef782a6be8ab67dd170b61d8d05ed595ab447de60a22fc9564149868134f",
+          "sha256": "7ab8ce5d849f87f9099f1a87af9953415b10e7edfa21b349714939737c6375ad",
+          "inference_seconds": 3.894,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -464,29 +945,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0713_original.wav",
-        "preview": "audio/TRACK1_zh_0713_original.mp3",
+        "preview": "audio/TRACK1_zh_0713_original.mp3?v=51ed8892a570",
         "duration": 10.46,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.98065185546875,
         "preview_gain": 0.8849994601908638,
+        "preview_sha256": "51ed8892a57041cb75cb3cfa0210b7883268b1bde5448ea372551b16a444cac7",
         "sha256": "4a41aded86055e18cebe918b47f1c3f2e44a3d4f790199da0baa66919bffe053"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0713_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0713_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0713_chatterbox.mp3?v=c7882f7bf446",
           "duration": 10.48,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 1.0169497728347778,
           "preview_gain": 0.8849994601908638,
+          "preview_sha256": "c7882f7bf446d3424e5c372732997acfdd787159d93e56d993cd07255a49dc03",
           "sha256": "bc4cca61a1867323c86d176b0758013006968a6ae4cb382d03a0dbcb6f198045",
           "inference_seconds": 1.562,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0713_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0713_seedvc.mp3?v=5b7e392e342e",
+          "duration": 10.449,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.8849994601908638,
+          "preview_sha256": "5b7e392e342ea72aed43e694b288199e90b82c02e2a764475833555987da2716",
+          "sha256": "9bb81f6fa3d58a702473102ea30ad6f0650d0c8fc3e57a5db6726db84bcbdc05",
+          "inference_seconds": 7.168,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0713_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0713_cosyvoice.mp3?v=c48f63a58ae0",
+          "duration": 10.48,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.8849994601908638,
+          "preview_sha256": "c48f63a58ae013c7e2a3b67e5b7908ec8e5bb818fb5349b64d43918e3da805e5",
+          "sha256": "8d2fd3e1015853b07142a89d1180ec4c4428e24856faa6f7721c9af53be91976",
+          "inference_seconds": 5.458,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -500,29 +1021,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0300_original.wav",
-        "preview": "audio/TRACK1_en_0300_original.mp3",
+        "preview": "audio/TRACK1_en_0300_original.mp3?v=1ba96b0f7127",
         "duration": 7.88,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.0955810546875,
         "preview_gain": 1.0,
+        "preview_sha256": "1ba96b0f71271e568a240327af09d3ba31f499f9aec180ce4a60b3939530febe",
         "sha256": "05e6198f9049e36da5f207ef7248b7b6b0633a2c86f42893959e42bea3676d9f"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0300_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0300_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0300_chatterbox.mp3?v=edb9e6a6dce1",
           "duration": 7.88,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.3524906039237976,
           "preview_gain": 1.0,
+          "preview_sha256": "edb9e6a6dce19d0b1c563af122fb6b6db13dcd2abd0df371ba6c6abb7ca368f8",
           "sha256": "0504446c58f951ca1273a8722979c9d6440ff18a443c9e70685bb49a6c5b8be9",
           "inference_seconds": 1.26,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0300_seedvc.wav",
+          "preview": "audio/TRACK1_en_0300_seedvc.mp3?v=cdd2a316ef55",
+          "duration": 7.872,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.6800774931907654,
+          "preview_gain": 1.0,
+          "preview_sha256": "cdd2a316ef55db42c6536d3c4e1a54082602eeac8b08fc2a61f40f3072faef9e",
+          "sha256": "ece2f76c1e02a4d20ded89119c9972c6b43d9f077b41ce3c1ef74e294e5c75c7",
+          "inference_seconds": 5.911,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0300_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0300_cosyvoice.mp3?v=66d4675d286c",
+          "duration": 7.88,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.7391819953918457,
+          "preview_gain": 1.0,
+          "preview_sha256": "66d4675d286c062cf46ef30c793da80d0246b3b3da58c7adbe3c75167317ddcb",
+          "sha256": "e6ab62fd6356dd83f21829e49d8a12a927c14288ea0abbfab90b54391dd20821",
+          "inference_seconds": 4.543,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -536,29 +1097,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0599_original.wav",
-        "preview": "audio/TRACK1_zh_0599_original.mp3",
+        "preview": "audio/TRACK1_zh_0599_original.mp3?v=d2e626af57d3",
         "duration": 7.089,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.200164794921875,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9090909003335693,
+        "preview_sha256": "d2e626af57d32973e4c714f003bcd0a4a9bb247bf7b4b4b91993bdce57f7f6c2",
         "sha256": "50ea44ff5e7d66eede34e112efa54b904fbed01d8880fbc2f5582285d1076412"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0599_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0599_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0599_chatterbox.mp3?v=ee1d3040eb21",
           "duration": 7.08,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.5984767079353333,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9090909003335693,
+          "preview_sha256": "ee1d3040eb21493f4ea900c1b6727ef1feb385749095e0f6f9cc7cc5e9f2c5bc",
           "sha256": "f7cdc7b315d4fc997765c70fb1211d86dd515008dbe2057d9ff4c836534798cc",
           "inference_seconds": 1.15,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0599_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0599_seedvc.mp3?v=290bb9338fee",
+          "duration": 7.082,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.6111137270927429,
+          "preview_gain": 0.9090909003335693,
+          "preview_sha256": "290bb9338feed6315fd7864b958a7503fa0494ef6d4d3983685b2012fd2e7dff",
+          "sha256": "3cc4e3c5223e8dba99af9414c8d3aa7078f997de5ee048711bdae0be2c630620",
+          "inference_seconds": 5.534,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0599_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0599_cosyvoice.mp3?v=29be8e022417",
+          "duration": 7.08,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.9090909003335693,
+          "preview_sha256": "29be8e0224175fe53fa652b31f4f8b51b14d9bfba7b277a85d9af5190fd20518",
+          "sha256": "b01a1598065787fcef52732c0569ea0f92cbf3b280f115fd60c93eff01f20be2",
+          "inference_seconds": 4.171,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -572,29 +1173,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0904_original.wav",
-        "preview": "audio/TRACK1_en_0904_original.mp3",
+        "preview": "audio/TRACK1_en_0904_original.mp3?v=5e1a4204beba",
         "duration": 6.423,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.060577392578125,
         "preview_gain": 1.0,
+        "preview_sha256": "5e1a4204beba11ceb09a00e85b88426e23451e039b298b6f3a0290df022e6223",
         "sha256": "a02799557fe86f5824353d608c871c38ebf732ee2ef61d73bd561ca58b9e1dcf"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0904_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0904_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0904_chatterbox.mp3?v=2a4836b15909",
           "duration": 6.44,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.2370063066482544,
           "preview_gain": 1.0,
+          "preview_sha256": "2a4836b15909678ceaafc4ab0746ef2603be43eca00cd61e5f6b9a88e85d51b4",
           "sha256": "0e932d77d74a6d2e55b4721e941620f6b3830b08a2de8c6f562874a8a5025b75",
           "inference_seconds": 1.04,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0904_seedvc.wav",
+          "preview": "audio/TRACK1_en_0904_seedvc.mp3?v=6df718ec0e89",
+          "duration": 6.42,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.8074700236320496,
+          "preview_gain": 1.0,
+          "preview_sha256": "6df718ec0e8950843a05b16aade7fd477eec347ebc285d06913602c66da01b73",
+          "sha256": "d83cadeeb757adcf8eb3ce4ff8948dfb374c79fe99e0e5048ec5813da82b2ef2",
+          "inference_seconds": 5.286,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0904_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0904_cosyvoice.mp3?v=b0db58722c69",
+          "duration": 6.44,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.3461238145828247,
+          "preview_gain": 1.0,
+          "preview_sha256": "b0db58722c697c5785205e8f5a25c10b74fdf462feeac680116c7ff755def7df",
+          "sha256": "2cdb21c845d29e108f257ed6c814479be0d336b4c5f401a3b6a30f39eee74af5",
+          "inference_seconds": 4.049,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -608,29 +1249,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0272_original.wav",
-        "preview": "audio/TRACK1_zh_0272_original.mp3",
+        "preview": "audio/TRACK1_zh_0272_original.mp3?v=ea510aa8e6b2",
         "duration": 4.55,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.37738037109375,
         "preview_gain": 1.0,
+        "preview_sha256": "ea510aa8e6b2cd62078da19c9cb6afa324623b4529e312238795ce26145343ec",
         "sha256": "fbc313f7539798cde6918075373ba9a4e4eac6c7353fa5df45d316b922f7fd32"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0272_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0272_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0272_chatterbox.mp3?v=d4848b7aa8f6",
           "duration": 4.56,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.2510787844657898,
           "preview_gain": 1.0,
+          "preview_sha256": "d4848b7aa8f6095fb8a6dad2e97e4a3af17077c882f593f3a4d9eb535f1f38c7",
           "sha256": "192269622aee56460bccc21e5617083839c7aeccd389b507293c75cb8b5ae6ac",
           "inference_seconds": 0.884,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0272_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0272_seedvc.mp3?v=24326542e308",
+          "duration": 4.54,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.601706862449646,
+          "preview_gain": 1.0,
+          "preview_sha256": "24326542e308538f64ea2c3bc26a54a58eac8b0fecc9030482ce441befa211f9",
+          "sha256": "ca140c156e81be5ec7454219a69cf6b85a197d0d3517abba5e98b753f73afdbc",
+          "inference_seconds": 4.229,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0272_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0272_cosyvoice.mp3?v=5217fe3317fb",
+          "duration": 4.56,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.456335186958313,
+          "preview_gain": 1.0,
+          "preview_sha256": "5217fe3317fb55cdab23a3fff7aa0f4129165d3ff0e6f8b9fbd59e26f4a36fd4",
+          "sha256": "5253167dd8c0d5f44857ba126a4aaff8a66dcfc2705610a4805d5dd32ef0407b",
+          "inference_seconds": 3.57,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -644,29 +1325,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0292_original.wav",
-        "preview": "audio/TRACK1_en_0292_original.mp3",
+        "preview": "audio/TRACK1_en_0292_original.mp3?v=7b735876dce5",
         "duration": 7.466,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.165374755859375,
         "preview_gain": 0.89588922593647,
+        "preview_sha256": "7b735876dce5151a0b92e4a0e7b2a3118d585eebc5771530db9f80443b8efd7e",
         "sha256": "7feb502f9e4398673d5147c3862ce22e64dcb1715cb79ddff88a7d51db39d0c1"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0292_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0292_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0292_chatterbox.mp3?v=1eb91392eadb",
           "duration": 7.48,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 1.0045884847640991,
           "preview_gain": 0.89588922593647,
+          "preview_sha256": "1eb91392eadb7c2bf073fa2f1db41f0a39e528b6638b91279a748f19cc8ea231",
           "sha256": "4cb6927b07c1ccfb0ddde151039b245575dd0c31658022419d6296d0b134b481",
           "inference_seconds": 1.158,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0292_seedvc.wav",
+          "preview": "audio/TRACK1_en_0292_seedvc.mp3?v=d48a99d01ec6",
+          "duration": 7.465,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.89588922593647,
+          "preview_sha256": "d48a99d01ec6fd94b76567607cf49b30901d12281c1da64c13c3dc97328be2a4",
+          "sha256": "5c09654a18e42381ec172f5df690c235035932f203a4fa4c3ce65be6ec4e0cec",
+          "inference_seconds": 5.913,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0292_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0292_cosyvoice.mp3?v=67534134bf07",
+          "duration": 7.48,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.5238116383552551,
+          "preview_gain": 0.89588922593647,
+          "preview_sha256": "67534134bf077975ebb88bb4b0606afcf6f7beb68dd90a8b4c210de6d3f9cd64",
+          "sha256": "b5d02a2cb0d5933339794c4119b6af6186a0571413a19245137df918df3d3470",
+          "inference_seconds": 4.293,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -680,29 +1401,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0881_original.wav",
-        "preview": "audio/TRACK1_zh_0881_original.mp3",
+        "preview": "audio/TRACK1_zh_0881_original.mp3?v=ee735297a9c1",
         "duration": 12.659,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.548675537109375,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "ee735297a9c1f693fa32f997ffc94bda51a00ba41a9e181e2110b64367fcbbb0",
         "sha256": "52cc920efde7a67a2ae2cef40c271f82bcb4e0494744e29dc7a5616bbebe4e3a"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0881_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0881_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0881_chatterbox.mp3?v=9fc3bb1f30ee",
           "duration": 12.68,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.6567187309265137,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "9fc3bb1f30eec56cbd24844f37257b495eb422d20c0dafb0c5cab8091da9c2e0",
           "sha256": "0aba56aca9a0a905095af4c608765b344a5235dcfbed1edae1e77b4b28f21632",
           "inference_seconds": 1.699,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0881_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0881_seedvc.mp3?v=1ce7a7450317",
+          "duration": 12.655,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "1ce7a745031771781d38b35820ee03aec199313180ff7efab51f358f54e1a1dc",
+          "sha256": "fe165ae78ef052fa51ac188d1b19499a2611526341cf05e7245062341b35a84e",
+          "inference_seconds": 8.802,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0881_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0881_cosyvoice.mp3?v=cceac42c2f85",
+          "duration": 12.68,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.7689497470855713,
+          "preview_gain": 0.9,
+          "preview_sha256": "cceac42c2f8513231cc59d37fcc4caa4e80c528d61ada1f25f544f64efcb4073",
+          "sha256": "eb0116bef85e44fdaaa305581905c794b17d2e563b1ac8222b1b665b91905b95",
+          "inference_seconds": 6.036,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -716,29 +1477,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0690_original.wav",
-        "preview": "audio/TRACK1_en_0690_original.mp3",
+        "preview": "audio/TRACK1_en_0690_original.mp3?v=2f6beda6de83",
         "duration": 7.758,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.1141357421875,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "2f6beda6de8300dffed31814dc3bb933ca643c81bb5d7d546e421997694eec8a",
         "sha256": "419c7955a7973781b2e65e1ebeb1750553396b146bdcd5ffd9d2e381ba4ce4f3"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0690_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0690_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0690_chatterbox.mp3?v=8d94f060cdb1",
           "duration": 7.76,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.8660833835601807,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "8d94f060cdb12fcf9726f48415f7b3da338b2432e07bc6687535c9076677bb99",
           "sha256": "15c206c22181ff6a32ffe73c44e8ee155e49247dd28e9302184e8000c911fdac",
           "inference_seconds": 1.255,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0690_seedvc.wav",
+          "preview": "audio/TRACK1_en_0690_seedvc.mp3?v=2daaf7765271",
+          "duration": 7.755,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "2daaf7765271e8b1ffdfd1d62ed5b2075483e02ff099712a9dec5b913f705757",
+          "sha256": "6d53bfeac34bade69d097b8aa3b3a78cadd588a5d18669e26f4cd58cc3c708ac",
+          "inference_seconds": 6.098,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0690_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0690_cosyvoice.mp3?v=7cb8aa789eb5",
+          "duration": 7.76,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.9,
+          "preview_sha256": "7cb8aa789eb5f7fac20aa1503da22bf262a9abc149b04030519bb2c9071a0516",
+          "sha256": "d4b4ff62f1efc02f4ea20799f56865604c10aafbbcc43b390953160ca0ac002d",
+          "inference_seconds": 4.511,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -752,29 +1553,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0346_original.wav",
-        "preview": "audio/TRACK1_zh_0346_original.mp3",
+        "preview": "audio/TRACK1_zh_0346_original.mp3?v=961c6a7117e6",
         "duration": 3.15,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.22216796875,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "961c6a7117e6089abfd1318995849c34918039a0c5b1e2bb686e3f2a7278384f",
         "sha256": "8af563b48a68d19945135c2b66c1ea18e2c3d3a5e84cd1cdf62d9561601943cb"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0346_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0346_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0346_chatterbox.mp3?v=7fe3aef8c8d4",
           "duration": 3.16,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.14015589654445648,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "7fe3aef8c8d4dd81321c83c9183a330474db656d9a0b33c99917aa0c28a1d51a",
           "sha256": "05e55fb658056e9ed09cad2a631592c4112ca66bffea74708d49b6c616993a31",
           "inference_seconds": 0.819,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0346_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0346_seedvc.mp3?v=1772cb61be69",
+          "duration": 3.146,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "1772cb61be69581387a6002be0ac50944253593f3c407b5b4c92ba6d0a42fe19",
+          "sha256": "652cc6bcc918be59faaed618d8a990d346ab071416db649e222877e8aecfa206",
+          "inference_seconds": 3.584,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0346_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0346_cosyvoice.mp3?v=4c82057842d5",
+          "duration": 3.16,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.33771011233329773,
+          "preview_gain": 0.9,
+          "preview_sha256": "4c82057842d549f77fd3ba8a520e323bdf2e012d5f29a612d1a018f269200350",
+          "sha256": "cec374fa221051ba2e5dfad5e74ee1fdba53beb2a453e6f66227256bc474e450",
+          "inference_seconds": 3.606,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -788,29 +1629,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0083_original.wav",
-        "preview": "audio/TRACK1_en_0083_original.mp3",
+        "preview": "audio/TRACK1_en_0083_original.mp3?v=5301457bbba7",
         "duration": 4.0,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.573211669921875,
         "preview_gain": 1.0,
+        "preview_sha256": "5301457bbba76efcbd4f81d750ccb42d0926fd0d329d050924b4535627ac82dd",
         "sha256": "ace81ca3cd76d654e46e81db015b8c46e55ce047ac3c60b90da4e409f936b2de"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0083_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0083_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0083_chatterbox.mp3?v=b27a7bd539ed",
           "duration": 4.0,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.2769511342048645,
           "preview_gain": 1.0,
+          "preview_sha256": "b27a7bd539ed39dbd9f7685dfb1b971927dc5fc2b4dea75d523e0e8b6d7f6162",
           "sha256": "e9e9d748affa57af92b26ad49fa17b6a424c2e603140a75ba2d65c2d0b23612b",
           "inference_seconds": 0.94,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0083_seedvc.wav",
+          "preview": "audio/TRACK1_en_0083_seedvc.mp3?v=c181301d24fd",
+          "duration": 3.994,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.5353855490684509,
+          "preview_gain": 1.0,
+          "preview_sha256": "c181301d24fdb531be3dd001068ced9b4187754c47ccd277bcd4257ec68f0bed",
+          "sha256": "01c8213f210f1c7306912696cd41724cd4696ef43f165cb68602acd0f9b68f9d",
+          "inference_seconds": 3.991,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0083_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0083_cosyvoice.mp3?v=2727aa605496",
+          "duration": 4.0,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.3975032866001129,
+          "preview_gain": 1.0,
+          "preview_sha256": "2727aa60549628de16c4051f37a66963dd58e398fba5ea1b44e028c3199e4cd8",
+          "sha256": "41f74e0b7f3ed0f0ac52005c487f1aa59af30f5f70d89d4b9b5727a36976697d",
+          "inference_seconds": 3.413,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -824,29 +1705,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_zh_0969_original.wav",
-        "preview": "audio/TRACK1_zh_0969_original.mp3",
+        "preview": "audio/TRACK1_zh_0969_original.mp3?v=342efd9c8a35",
         "duration": 7.6,
         "sample_rate": 44100,
         "channels": 1,
         "peak": 0.284393310546875,
-        "preview_gain": 1.0,
+        "preview_gain": 0.9,
+        "preview_sha256": "342efd9c8a35f5b8a87f9ee463a87132ab397ed3b51de941ba8db74a28c5761e",
         "sha256": "57dcb4de2f29c612ad0e72d8003b04c4f50ae19da95138af62830e581b4cff54"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_zh_0969_chatterbox.wav",
-          "preview": "audio/TRACK1_zh_0969_chatterbox.mp3",
+          "preview": "audio/TRACK1_zh_0969_chatterbox.mp3?v=f306af4d97c3",
           "duration": 7.6,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.4216826558113098,
-          "preview_gain": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "f306af4d97c3b06ebaae6a1da1705e9f73f689a7b14dcf846e2a84c30cb48ec8",
           "sha256": "fa3dc901abc0b172b2ec1ee8cf19c0bc6cc1cf49f3e9277a0714899a1aad4095",
           "inference_seconds": 1.173,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_zh_0969_seedvc.wav",
+          "preview": "audio/TRACK1_zh_0969_seedvc.mp3?v=798c7429fc8f",
+          "duration": 7.593,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 1.0,
+          "preview_gain": 0.9,
+          "preview_sha256": "798c7429fc8f4328c722db2f904628d23930dd4192c5005ccfa4298b3a0c7395",
+          "sha256": "f890e3602eec08f2ecee69401a09b4c28a52d1e291a4f14efa082608f73c1db7",
+          "inference_seconds": 6.025,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_zh_0969_cosyvoice.wav",
+          "preview": "audio/TRACK1_zh_0969_cosyvoice.mp3?v=550977d3a000",
+          "duration": 7.6,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.9900000095367432,
+          "preview_gain": 0.9,
+          "preview_sha256": "550977d3a000c4c4f9466aecd6e654562b4492ad2e6e69e09b76d903820cf53f",
+          "sha256": "33909d62e90939e0669d4635593ade0bf539c8e101307cc881ba6a12d69932be",
+          "inference_seconds": 4.483,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
@@ -860,29 +1781,69 @@
       "origin": "Film or TTS; per-item provenance unconfirmed",
       "original": {
         "wav": "audio/TRACK1_en_0608_original.wav",
-        "preview": "audio/TRACK1_en_0608_original.mp3",
+        "preview": "audio/TRACK1_en_0608_original.mp3?v=00230338e64f",
         "duration": 4.588,
         "sample_rate": 16000,
         "channels": 1,
         "peak": 0.139404296875,
         "preview_gain": 1.0,
+        "preview_sha256": "00230338e64f779063dfc9050a86b3b514cdc6326fe15b46a8c2f135719c4bf1",
         "sha256": "8d424271c7a557bf1cbd86a2df815fc898cfdab97e7160ea6c427056d10a0419"
       },
       "outputs": {
         "chatterbox": {
           "wav": "audio/TRACK1_en_0608_chatterbox.wav",
-          "preview": "audio/TRACK1_en_0608_chatterbox.mp3",
+          "preview": "audio/TRACK1_en_0608_chatterbox.mp3?v=1599fe0889cf",
           "duration": 4.6,
           "sample_rate": 24000,
           "channels": 1,
           "peak": 0.8754469156265259,
           "preview_gain": 1.0,
+          "preview_sha256": "1599fe0889cfc6f14ae1765ae9e783162e6fd468c81fcdd65248159cce9c780e",
           "sha256": "e485fcd0ab9ce0597eb7c9bb7fb94cd6b35fb082f6f0ea9bcdb9119f810416aa",
           "inference_seconds": 0.909,
           "parameters": {
             "native_cfm_steps": 10,
             "seed": 1234,
             "watermark": "required; CUDA Perth on CUDA"
+          }
+        },
+        "seedvc": {
+          "wav": "audio/TRACK1_en_0608_seedvc.wav",
+          "preview": "audio/TRACK1_en_0608_seedvc.mp3?v=f37666c71b45",
+          "duration": 4.586,
+          "sample_rate": 22050,
+          "channels": 1,
+          "peak": 0.5236037969589233,
+          "preview_gain": 1.0,
+          "preview_sha256": "f37666c71b45f65c74208a93e70c14a7a806ce7fc92833c94855ea1e60cf6bc5",
+          "sha256": "883658656444ccaacee7c9c0bcf588c189cd7b25321037dfce0f0ef03bb328ac",
+          "inference_seconds": 4.282,
+          "parameters": {
+            "diffusion_steps": 25,
+            "length_adjust": 1.0,
+            "intelligibility_cfg_rate": 0.7,
+            "similarity_cfg_rate": 0.7,
+            "convert_style": false,
+            "anonymization_only": false
+          }
+        },
+        "cosyvoice": {
+          "wav": "audio/TRACK1_en_0608_cosyvoice.wav",
+          "preview": "audio/TRACK1_en_0608_cosyvoice.mp3?v=22ee33125897",
+          "duration": 4.6,
+          "sample_rate": 24000,
+          "channels": 1,
+          "peak": 0.34982064366340637,
+          "preview_gain": 1.0,
+          "preview_sha256": "22ee33125897cccd1a84ed6c0419b0d8dcc3755ec7d10f7028d9c608628f2c45",
+          "sha256": "4e3ab166575e72a8c07c98731caad34fd154a172594d4fabd51ee1efd620f510",
+          "inference_seconds": 3.885,
+          "parameters": {
+            "stream": false,
+            "speed": 1.0,
+            "fp16": false,
+            "seed": 1234
           }
         }
       }
