@@ -1,0 +1,617 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>第二轮最终模型 · 94 类成功与失败对照</title>
+<style>
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:18px;color:#193438;background:#f1f5f3;font:16px/1.6 system-ui,sans-serif}header,section,nav{background:white;border:1px solid #d7e4df;border-radius:13px;padding:16px;margin-bottom:12px}h1,h2,p{margin:0 0 8px}h1{font-size:clamp(22px,4vw,34px)}h2{font-size:20px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sample{min-width:0;padding:12px;border-radius:9px;background:#e6f3ed}.sample:last-child{background:#f7efea}.muted{font-size:14px;color:#48686a}audio{display:block;width:100%;margin:8px 0;height:42px}a{color:#09695d}nav{position:sticky;top:0;z-index:1}select{border:1px solid #9ab5ad;border-radius:6px;padding:6px;background:white;font:inherit}section{scroll-margin-top:82px}summary{cursor:pointer}@media(max-width:680px){.pair{grid-template-columns:1fr}}
+</style><main><header><a href="../index.html">← 返回试听总页</a><h1>第二轮最终模型 · 94 类成功与失败对照</h1>
+<p>封存测试集每类 10 条。按 GPT‑6.3 Astra 听评抽取，成功指目标事件明确，失败指目标事件未辨出，存疑样本独立计数。成功判断只针对目标事件能否辨认。</p><p>排名按第二轮训练清单的标签样本数降序，在本页 94 类中计算。相同数量并列，多标签样本分别计入对应类别。<a href="training_counts.csv">下载数量和排名表</a></p><p>部分样本有尖音或长尾，建议先调低音量。</p></header>
+<nav><label>跳到类别 <select id="category"><option value="">选择类别</option><option value="applause">applause</option><option value="blow">blow</option><option value="boo">boo</option><option value="breath">breath</option><option value="breathless">breathless</option><option value="burp">burp</option><option value="call-ei">call-ei</option><option value="call-hey">call-hey</option><option value="call-oi">call-oi</option><option value="call-wei">call-wei</option><option value="cheer">cheer</option><option value="chew">chew</option><option value="choked_up">choked_up</option><option value="chuckle">chuckle</option><option value="clap">clap</option><option value="cluck">cluck</option><option value="cough">cough</option><option value="cry">cry</option><option value="crying">crying</option><option value="disapproval-eww">disapproval-eww</option><option value="disapproval-hmph">disapproval-hmph</option><option value="disapproval-qie">disapproval-qie</option><option value="disapproval-yi">disapproval-yi</option><option value="exhale">exhale</option><option value="gasp">gasp</option><option value="giggle">giggle</option><option value="groan">groan</option><option value="grunt">grunt</option><option value="hesitation-ah">hesitation-ah</option><option value="hesitation-hmm">hesitation-hmm</option><option value="hesitation-uh">hesitation-uh</option><option value="hiccup">hiccup</option><option value="hiss">hiss</option><option value="hum">hum</option><option value="inhale">inhale</option><option value="kiss">kiss</option><option value="laugh">laugh</option><option value="laughing">laughing</option><option value="lick">lick</option><option value="lip_smack">lip_smack</option><option value="lip_trill">lip_trill</option><option value="mock_kiss">mock_kiss</option><option value="mumbling">mumbling</option><option value="nose_blowing">nose_blowing</option><option value="pant">pant</option><option value="question-ah">question-ah</option><option value="question-ei">question-ei</option><option value="question-hmm">question-hmm</option><option value="question-huh">question-huh</option><option value="question-oh">question-oh</option><option value="question-yi">question-yi</option><option value="rapid_breath">rapid_breath</option><option value="raspberry">raspberry</option><option value="response-ah">response-ah</option><option value="response-hmm">response-hmm</option><option value="response-oh">response-oh</option><option value="retch">retch</option><option value="roar">roar</option><option value="satisfaction-ah">satisfaction-ah</option><option value="satisfaction-hmm">satisfaction-hmm</option><option value="scoff">scoff</option><option value="scream">scream</option><option value="shouting">shouting</option><option value="shush">shush</option><option value="sigh">sigh</option><option value="singing">singing</option><option value="slurp">slurp</option><option value="sneeze">sneeze</option><option value="snicker">snicker</option><option value="sniff">sniff</option><option value="sniffle">sniffle</option><option value="snore">snore</option><option value="snort">snort</option><option value="sob">sob</option><option value="spit">spit</option><option value="stuttering">stuttering</option><option value="surprise-ah">surprise-ah</option><option value="surprise-oh">surprise-oh</option><option value="surprise-wow">surprise-wow</option><option value="surprise-yo">surprise-yo</option><option value="swallow">swallow</option><option value="teeth_chattering">teeth_chattering</option><option value="teeth_grinding">teeth_grinding</option><option value="throat_clearing">throat_clearing</option><option value="tongue_fluttering">tongue_fluttering</option><option value="trembling">trembling</option><option value="tsk">tsk</option><option value="vomit">vomit</option><option value="wail">wail</option><option value="whimper">whimper</option><option value="whine">whine</option><option value="whispering">whispering</option><option value="whistle">whistle</option><option value="yawn">yawn</option></select></label></nav>
+<section id="applause"><h2>applause</h2><p class="muted"><strong>训练样本 2,329 条 · 第 58 / 94 名</strong></p><p class="muted">明确 0 · 存疑 0 · 未辨出 10</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">applause_04 · 3.04 秒</div>
+<audio controls preload="none" src="../media/f8fb117a8da3b5282c847426.mp3" aria-label="失败 applause_04"></audio>
+<p>...now, [applause]let&#x27;s move on to the next slide.</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体清晰平稳。他用沉稳而略带正式的语气说道：“Now, group applause, let&#x27;s move on to the next slide.” 说话过程中，背景响起一阵群体鼓掌声。）</p><p>直读 group applause</p></details></div></div></section>
+<section id="blow"><h2>blow</h2><p class="muted"><strong>训练样本 1,127 条 · 第 76 / 94 名</strong></p><p class="muted">明确 1 · 存疑 2 · 未辨出 7</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">blow_06 · 3.04 秒</div>
+<audio controls preload="none" src="../media/a6ba2df0d595ef9485cf726a.mp3" aria-label="成功 blow_06"></audio>
+<p>[blow]全是灰。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑。说话人先吹出一口气，随后用平静的语气说道：“全是灰。”）</p><p>全是灰前连续两股明显吹气</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">blow_05 · 1.76 秒</div>
+<audio controls preload="none" src="../media/4358425c8d82fbdc9e585a8d.mp3" aria-label="失败 blow_05"></audio>
+<p>[blow]Careful, Grandma.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音清亮。在说出“Careful, Grandma.”之前，先发出一声吹气声，随后以平稳的语速和略带关切的语气说道。）</p></details></div></div></section>
+<section id="boo"><h2>boo</h2><p class="muted"><strong>训练样本 869 条 · 第 88 / 94 名</strong></p><p class="muted">明确 1 · 存疑 3 · 未辨出 6</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">boo_06 · 3.84 秒</div>
+<audio controls preload="none" src="../media/25811abb6b68b4dde79ac42c.mp3" aria-label="成功 boo_06"></audio>
+<p>[boo]这踢的什么呀，退钱！</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，情绪激动。在说话前，先发出一声群体喝倒彩的嘘声。随后，他用愤怒而急促的语气大声喊道：这踢的什么呀，退钱！）</p><p>抱怨球赛前清楚拖出嘘声</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">boo_01 · 19.2 秒</div>
+<audio controls preload="none" src="../media/7a7c438e20a92fe3a847eb13.mp3" aria-label="失败 boo_01"></audio>
+<p>Refund now! [boo]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，情绪激动，语速较快，语气强硬。他大声喊道：“Refund now!” 话音刚落，便响起一阵群体的喝倒彩声。）</p><p>喊完后低频突突声持续，像马达</p></details></div></div></section>
+<section id="breath"><h2>breath</h2><p class="muted"><strong>训练样本 23,902 条 · 第 6 / 94 名</strong></p><p class="muted">明确 6 · 存疑 3 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">breath_06 · 20.32 秒</div>
+<audio controls preload="none" src="../media/00a174cf7e9bcf109b583010.mp3" aria-label="成功 breath_06"></audio>
+<p>那么这种宾馆呢我们在任何一个城市都可以看得到，什么叫做宾馆呢？就是价格便宜，但是相对应的问题也出现了，就是他们的服务态度比较差，那么他们的整个的环境呢也比较差。[breath]那么舒适度啊也没那么好，房间可能比较小，卫生做得没那么好，还没那么安全。然后他们之间没有品牌信任</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是中年男性，声音低沉浑厚，语速平稳，整体表达较为平静。接着说道：“那么这种宾馆呢我们在任何一个城市都可以看得到，什么叫做宾馆呢？就是价格便宜，但是相对应的问题也出现了，就是他们的服务态度比较差，那么他们的整个的环境呢也比较差。”随后呼吸了一下。接着说道：“那么舒适度啊也没那么好，房间可能比较小，卫生做得没那么好，还没那么安全。然后他们之间没有品牌信任”）</p><p>讲宾馆时多次停下来吸气</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">breath_02 · 8.32 秒</div>
+<audio controls preload="none" src="../media/55a2fae117dd2a6458ead823.mp3" aria-label="失败 breath_02"></audio>
+<p>Conan, Conan, I didn&#x27;t forget about you. Come with me behind the tree. Come on, come on, little guy. [breath] Yeah, come on, come with me.</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，音色清晰，整体语调平稳。说话人用温和而略带安抚的语气说道：“Conan, Conan, I didn&#x27;t forget about you. Come with me behind the tree. Come on, come on, little guy.” 语速中等偏快，语气中带着鼓励和亲昵。在说“Yeah, come on, come with me”之前，说话人发出一声呼吸声，随后继续用轻快的语调说完最后一句。）</p><p>配乐下连喊来吧，缺乏独立换气声</p></details></div></div></section>
+<section id="breathless"><h2>breathless</h2><p class="muted"><strong>训练样本 4,003 条 · 第 44 / 94 名</strong></p><p class="muted">明确 6 · 存疑 3 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">breathless_07 · 3.84 秒</div>
+<audio controls preload="none" src="../media/7400064416799e2cbd23f4e2.mp3" aria-label="成功 breathless_07"></audio>
+<p>&lt;breathless&gt;累、累死我了&lt;/breathless&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，听起来像是刚经历了一番体力消耗。他气喘吁吁地说道：“累，累死我了。”）</p><p>连续喘气，累字说一半又喘</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">breathless_03 · 1.76 秒</div>
+<audio controls preload="none" src="../media/5e6c6a9b382f05ee169eb7f9.mp3" aria-label="失败 breathless_03"></audio>
+<p>&lt;breathless&gt;Fucking die already, would you?&lt;/breathless&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音略带沙哑，整体情绪激动。她气喘吁吁地说道：“Fucking die already, would you?”）</p></details></div></div></section>
+<section id="burp"><h2>burp</h2><p class="muted"><strong>训练样本 2,065 条 · 第 59 / 94 名</strong></p><p class="muted">明确 5 · 存疑 2 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">burp_04 · 42.56 秒</div>
+<audio controls preload="none" src="../media/a43b341319ccb392d65d3c0f.mp3" aria-label="成功 burp_04"></audio>
+<p>The milk went down too fast, we pick up the picture book at the bear page [burp]</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音清晰平稳。他用平静的语气说道：&#x27;The milk went down too fast, we pick up the picture book at the bear page.&#x27; 说完后，发出一声饱嗝。）</p><p>句后一声低短嗝，随后长时间电鸣</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">burp_02 · 4.16 秒</div>
+<audio controls preload="none" src="../media/f391653c4dd95db3654c80ce.mp3" aria-label="失败 burp_02"></audio>
+<p>Man, I am absolutely stuffed [burp] I don&#x27;t think I can eat for a week.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平缓，语气中带着明显的满足感。他说道：“Man, I am absolutely stuffed.” 话音刚落，便发出一声饱嗝，随后继续说道：“I don&#x27;t think I can eat for a week.”）</p></details></div></div></section>
+<section id="call-ei"><h2>call-ei</h2><p class="muted"><strong>训练样本 1,087 条 · 第 77 / 94 名</strong></p><p class="muted">明确 4 · 存疑 2 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">call-ei_07 · 4.64 秒</div>
+<audio controls preload="none" src="../media/4bb80f07d0a6d1d53b4eadce.mp3" aria-label="成功 call-ei_07"></audio>
+<p>哎呀今天这烤鸭真不错，你回去[call-ei]烤鸭酱忘了拿！</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮，语速中等，情绪轻松愉快。她说道：“哎呀今天这烤鸭真不错，你回去……”话音未落，突然发出一声呼唤：“诶！”随后继续说道：“烤鸭酱忘了拿！”）</p><p>烤鸭酱忘了拿前音调抬高喊欸</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">call-ei_05 · 2.08 秒</div>
+<audio controls preload="none" src="../media/30f3a03d9f4dcabe99c9a40f.mp3" aria-label="失败 call-ei_05"></audio>
+<p>[call-ei] Wait up, I think I dropped my keys back there.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，音色清晰。他先呼唤了一声，随后语速平稳地说道：“Wait up, I think I dropped my keys back there.”）</p></details></div></div></section>
+<section id="call-hey"><h2>call-hey</h2><p class="muted"><strong>训练样本 5,140 条 · 第 35 / 94 名</strong></p><p class="muted">明确 6 · 存疑 1 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">call-hey_07 · 4.48 秒</div>
+<audio controls preload="none" src="../media/dec7049326868bb7ce4b2545.mp3" aria-label="成功 call-hey_07"></audio>
+<p>[call-hey]! Ah-ah! No messing with the nice girl&#x27;s stuff!</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮，音调偏高，语气中带着明显的警告意味。她开口前先发出一声呼唤：嘿，随即用略带沙哑的嗓音说道：啊啊！别碰那个好女孩的东西！）</p><p>两声嘿之间有刺耳尖叫</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">call-hey_05 · 3.36 秒</div>
+<audio controls preload="none" src="../media/d5e1cad6135f4827ccc9a5d2.mp3" aria-label="失败 call-hey_05"></audio>
+<p>[call-hey], come on, Dude! Dude! Stop the car!</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，音色浑厚，情绪激动。他大喊着：“Come on, Dude! Dude! Stop the car!”）</p><p>只喊了 come on 和 dude</p></details></div></div></section>
+<section id="call-oi"><h2>call-oi</h2><p class="muted"><strong>训练样本 861 条 · 第 89 / 94 名</strong></p><p class="muted">明确 1 · 存疑 4 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">call-oi_04 · 3.84 秒</div>
+<audio controls preload="none" src="../media/55344147b557b5e162b4bb69.mp3" aria-label="成功 call-oi_04"></audio>
+<p>[call-oi]bring up those rivets before break time, or we&#x27;re stuck here!</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，音色粗犷，整体清晰有力。说话人以急促而紧张的语速喊道：“Oi！Bring up those rivets before break time, or we&#x27;re stuck here！”语气中充满紧迫感，语调高亢，句尾加重，表现出明显的焦虑与催促情绪。）</p><p>起句大声喊出清晰的 Oi</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">call-oi_03 · 1.92 秒</div>
+<audio controls preload="none" src="../media/6933d332f133946a3415f0af.mp3" aria-label="失败 call-oi_03"></audio>
+<p>Keep the formation! [call-oi]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语气坚定有力。他大声喊道：“Keep the formation!” 说完后，发出一声呼唤。）</p></details></div></div></section>
+<section id="call-wei"><h2>call-wei</h2><p class="muted"><strong>训练样本 870 条 · 第 87 / 94 名</strong></p><p class="muted">明确 8 · 存疑 0 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">call-wei_03 · 6.08 秒</div>
+<audio controls preload="none" src="../media/f7eef85d3a7da689923aafa3.mp3" aria-label="成功 call-wei_03"></audio>
+<p>师傅哎师傅[call-wei]那个旧轴承你放哪儿了？我这儿等着装呢！</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，略带沙哑，语速中等偏快，语气中透着焦急。他先是呼唤道：师傅哎师傅，随后发出一声呼唤：喂，接着急切地问道：那个旧轴承你放哪儿了？我这儿等着装呢！）</p><p>喊两遍师傅后单独一声喂</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">call-wei_02 · 3.04 秒</div>
+<audio controls preload="none" src="../media/903907ebc53d0f5ba6adef47.mp3" aria-label="失败 call-wei_02"></audio>
+<p>[call-wei]！是谁在那儿？</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气紧张。他先发出一声呼唤，随即用急促而警惕的语调问道：「是谁在那儿？」）</p><p>只有是谁在那儿的问句</p></details></div></div></section>
+<section id="cheer"><h2>cheer</h2><p class="muted"><strong>训练样本 2,453 条 · 第 55 / 94 名</strong></p><p class="muted">明确 6 · 存疑 3 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">cheer_06 · 4.16 秒</div>
+<audio controls preload="none" src="../media/4e4353c2617ce1413fde2812.mp3" aria-label="成功 cheer_06"></audio>
+<p>[cheer]终于等到你啦！</p>
+<details><summary>剧本和听评备注</summary><p>（女子音调偏高，声音清亮，充满活力。在说话前，她先发出一声响亮的欢呼。随后，她带着明显的喜悦和激动情绪，语速较快地说道：“终于等到你啦！”）</p><p>高亢拖长的耶接终于等到你</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">cheer_07 · 4.16 秒</div>
+<audio controls preload="none" src="../media/454e4be40aa1b15dcb9db2c3.mp3" aria-label="失败 cheer_07"></audio>
+<p>[cheer]刚才那波团战拉扯得简直完美！</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，情绪激动。在一阵欢呼声后，他语速较快，语气中带着明显的兴奋与赞赏，说道：“刚才那波团战拉扯得简直完美！”）</p><p>只是兴奋地讲解团战</p></details></div></div></section>
+<section id="chew"><h2>chew</h2><p class="muted"><strong>训练样本 1,707 条 · 第 64 / 94 名</strong></p><p class="muted">明确 0 · 存疑 2 · 未辨出 8</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">chew_10 · 6.88 秒</div>
+<audio controls preload="none" src="../media/e5934062fe65eb5d961b0af2.mp3" aria-label="失败 chew_10"></audio>
+<p>[chew]真搞不懂编剧怎么想的，男主居然会选这个女配。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音，音调偏高，音色清亮，整体清晰。说话人开口前发出咀嚼声，随后用略带抱怨和不解的语气说道：“真搞不懂编剧怎么想的，男主居然会选这个女配。”）</p><p>开头更像吸鼻子</p></details></div></div></section>
+<section id="choked_up"><h2>choked_up</h2><p class="muted"><strong>训练样本 5,779 条 · 第 31 / 94 名</strong></p><p class="muted">明确 3 · 存疑 6 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">choked_up_07 · 9.6 秒</div>
+<audio controls preload="none" src="../media/758d65c455aedd5ae96fdfc2.mp3" aria-label="成功 choked_up_07"></audio>
+<p>&lt;choked_up&gt;终于出分了……爸，我这次没考好，对不起……我不说了。&lt;/choked_up&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音低沉，音色略带沙哑，情绪悲伤。她哽咽着说道：“终于出分了……爸，我这次没考好，对不起……我不说了。”）</p><p>喊爸时哽住，随后带哭腔断续吸气</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">choked_up_01 · 8.64 秒</div>
+<audio controls preload="none" src="../media/b96fd03fb5340d6902c0e14e.mp3" aria-label="失败 choked_up_01"></audio>
+<p>&lt;choked_up&gt;A lot of people don&#x27;t know that it takes a toll on you.&lt;/choked_up&gt; I&#x27;m about to cry. &lt;choked_up&gt;But it takes a toll on you. You wanna give up sometimes but I refuse to.&lt;/choked_up&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音低沉，略带沙哑，情绪激动。她哽咽着说：&quot;A lot of people don&#x27;t know that it takes a toll on you.&quot; 说完后，她声音颤抖地补充道：&quot;I&#x27;m about to cry.&quot; 随即，她再次哽咽着说：&quot;But it takes a toll on you. You wanna give up sometimes but I refuse to.&quot;）</p><p>虽念到要哭了，但语流平稳</p></details></div></div></section>
+<section id="chuckle"><h2>chuckle</h2><p class="muted"><strong>训练样本 51,857 条 · 第 4 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">chuckle_07 · 2.72 秒</div>
+<audio controls preload="none" src="../media/d82352a6288e54229dc50712.mp3" aria-label="成功 chuckle_07"></audio>
+<p>[chuckle][chuckle]二位爷，有话咱好说啊。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气中带着一丝讨好和小心翼翼。他开口前先轻笑两声，随后用平缓而略带安抚的语调说道：“二位爷，有话咱好说啊。”）</p><p>二位爷前轻轻嘿嘿两声</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">chuckle_02 · 3.68 秒</div>
+<audio controls preload="none" src="../media/35192651d38ae41f05e87633.mp3" aria-label="失败 chuckle_02"></audio>
+<p>Come on. [chuckle] Is my son an idiot?</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体音色浑厚。他先用略带不耐烦的语气说道：“Come on.” 话音刚落，发出一声轻笑，随后语气转为质问，语速加快，带着明显的愤怒和不解说道：“Is my son an idiot?”）</p></details></div></div></section>
+<section id="clap"><h2>clap</h2><p class="muted"><strong>训练样本 2,015 条 · 第 61 / 94 名</strong></p><p class="muted">明确 0 · 存疑 1 · 未辨出 9</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">clap_04 · 4.16 秒</div>
+<audio controls preload="none" src="../media/548193c7ee37c7c433277039.mp3" aria-label="失败 clap_04"></audio>
+<p>Some applause. Mm-hmm. [clap] [laugh] This is great. You can come with us.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，音色清亮，整体情绪轻松愉快。他先说道：&#x27;Some applause.&#x27; 随后发出一声肯定的回应：&#x27;Mm-hmm.&#x27; 接着，他发出一阵零星拍手声，随即轻笑了一声。他继续说道：&#x27;This is great.&#x27; 语气中带着明显的喜悦。最后，他用轻松的语调说：&#x27;You can come with us.&#x27;）</p><p>说出 some applause，没听见拍掌</p></details></div></div></section>
+<section id="cluck"><h2>cluck</h2><p class="muted"><strong>训练样本 989 条 · 第 81 / 94 名</strong></p><p class="muted">明确 4 · 存疑 3 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">cluck_05 · 6.4 秒</div>
+<audio controls preload="none" src="../media/445f2e5653c00ee018cd3e32.mp3" aria-label="成功 cluck_05"></audio>
+<p>[cluck] He really went all in without any backup items. That&#x27;s a rookie mistake right there, friend.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平稳，语气中带着一丝无奈与调侃。他开口前发出连续啧啧声，随后说道：“He really went all in without any backup items. That&#x27;s a rookie mistake right there, friend.”）</p><p>起句前和两句间均有清晰啧啧声</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">cluck_10 · 7.84 秒</div>
+<audio controls preload="none" src="../media/63cf2b965886da3f4c6f0c4a.mp3" aria-label="失败 cluck_10"></audio>
+<p>这家的肉夹馍，馍烤得酥脆，里面的腊汁肉炖得软烂入味 [cluck]。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮柔和。她用平稳的语速和自然的语调说道：“这家的肉夹馍，馍烤得酥脆，里面的腊汁肉炖得软烂入味。”说完后，发出一声啧啧声。）</p><p>末尾轻咳</p></details></div></div></section>
+<section id="cough"><h2>cough</h2><p class="muted"><strong>训练样本 12,049 条 · 第 14 / 94 名</strong></p><p class="muted">明确 9 · 存疑 0 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">cough_05 · 30.08 秒</div>
+<audio controls preload="none" src="../media/efa0e2b5beda287329dec02d.mp3" aria-label="成功 cough_05"></audio>
+<p>[cough] You ever shot a gun?</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏低，声音略带沙哑，整体柔和。她开口前先咳嗽了一声，随后用平静而略带试探的语气说道：&quot;You ever shot a gun?&quot;）</p><p>咳了一声后出现很长的哼唱</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">cough_04 · 2.88 秒</div>
+<audio controls preload="none" src="../media/54ba6b39194a5328a7ce6f65.mp3" aria-label="失败 cough_04"></audio>
+<p>Carly? [cough] [cough] What the--</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，语气起初平静。她开口说道：“Carly？”话音未落，突然连续发出两声咳嗽，声音略显急促。咳嗽结束后，她语气一变，带着惊讶和一丝慌乱，继续说道：“What the--”）</p><p>啊一声倒吸气，像吃惊</p></details></div></div></section>
+<section id="cry"><h2>cry</h2><p class="muted"><strong>训练样本 4,166 条 · 第 43 / 94 名</strong></p><p class="muted">明确 2 · 存疑 5 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">cry_06 · 8.16 秒</div>
+<audio controls preload="none" src="../media/abfa55cf7d197adf20875fae.mp3" aria-label="成功 cry_06"></audio>
+<p>我在这座城市的每一个角落里都能感受到你的气息[cry]。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音低沉，音色柔和，情绪悲伤。她用缓慢而沉重的语速说道：“我在这座城市的每一个角落里都能感受到你的气息。”说完后，她抽泣起来。）</p><p>吸鼻后连续几声抽泣</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">cry_04 · 5.76 秒</div>
+<audio controls preload="none" src="../media/68b5ef43f6e166db2a207e74.mp3" aria-label="失败 cry_04"></audio>
+<p>No, no, no, wait, wait, wait, wait, wait! Wait, wait, wait! [cry] This isn&#x27;t over.</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，情绪紧张激动。她语速极快，语气急促，带着明显的惊慌与挣扎。说话过程中，她发出一声抽泣，随后继续急切地说道：&quot;No, no, no, wait, wait, wait, wait, wait! Wait, wait, wait!&quot; 声音中充满恐惧与不甘。紧接着，她再次抽泣，声音颤抖着，带着哭腔说道：&quot;This isn&#x27;t over.&quot;）</p></details></div></div></section>
+<section id="crying"><h2>crying</h2><p class="muted"><strong>训练样本 16,953 条 · 第 11 / 94 名</strong></p><p class="muted">明确 5 · 存疑 4 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">crying_07 · 7.04 秒</div>
+<audio controls preload="none" src="../media/ca5b1df24058f6a3c48bc82f.mp3" aria-label="成功 crying_07"></audio>
+<p>&lt;crying&gt;我真的尽力了，可分数还是不够，我对不起你们……&lt;/crying&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，情绪悲伤。她哭着说道：“我真的尽力了，可分数还是不够，我对不起你们……”）</p><p>声音发颤带鼻音，分数不够处拖着哭腔</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">crying_10 · 4.48 秒</div>
+<audio controls preload="none" src="../media/31691937fae5fcbfa696472d.mp3" aria-label="失败 crying_10"></audio>
+<p>&lt;crying&gt;嗯，你要洗澡吗？洗完澡出来，我们吃饭吧。&lt;/crying&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位音调偏高的年轻女性，声音柔和且略带颤抖。她带着哭腔说道：“嗯，你要洗澡吗？洗完澡出来，我们吃饭吧。”）</p><p>平静问要不要洗澡，没听出哭腔</p></details></div></div></section>
+<section id="disapproval-eww"><h2>disapproval-eww</h2><p class="muted"><strong>训练样本 916 条 · 第 83 / 94 名</strong></p><p class="muted">明确 0 · 存疑 2 · 未辨出 8</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">disapproval-eww_05 · 5.6 秒</div>
+<audio controls preload="none" src="../media/01a327bb8adbcf60a43eed5b.mp3" aria-label="失败 disapproval-eww_05"></audio>
+<p>Standing in the old garage, looking at the oily tools. [disapproval-eww] They are dirty.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调中等偏低，声音清晰，略带沙哑。他平静地说道：“Standing in the old garage, looking at the oily tools.” 话音刚落，他发出一声表示厌恶的拟声呕吐，随后语气变得低沉，继续说道：“They are dirty.”）</p><p>只有短咳，缺少嫌恶拖音</p></details></div></div></section>
+<section id="disapproval-hmph"><h2>disapproval-hmph</h2><p class="muted"><strong>训练样本 6,210 条 · 第 29 / 94 名</strong></p><p class="muted">明确 6 · 存疑 3 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">disapproval-hmph_07 · 5.44 秒</div>
+<audio controls preload="none" src="../media/72c42eb8f069d0816384d761.mp3" aria-label="成功 disapproval-hmph_07"></audio>
+<p>这保险我[disapproval-hmph]我不需要，谢谢。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，语气平静。他说道：这保险我。随后发出一声冷哼，接着继续说道：我不需要，谢谢。）</p><p>我不需要前低哼一声，明显不屑</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">disapproval-hmph_02 · 5.44 秒</div>
+<audio controls preload="none" src="../media/51ffa91d85940cc56f63f960.mp3" aria-label="失败 disapproval-hmph_02"></audio>
+<p>[disapproval-hmph] Well, you have exactly ten minutes to figure this out before I call someone else.</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体清晰。他先发出一声冷哼，随后语气平静但略带压迫感地说道：“Well, you have exactly ten minutes to figure this out before I call someone else.”）</p></details></div></div></section>
+<section id="disapproval-qie"><h2>disapproval-qie</h2><p class="muted"><strong>训练样本 1,032 条 · 第 79 / 94 名</strong></p><p class="muted">明确 1 · 存疑 4 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">disapproval-qie_10 · 30.56 秒</div>
+<audio controls preload="none" src="../media/2fc4f8225253a26606c5674e.mp3" aria-label="成功 disapproval-qie_10"></audio>
+<p>上古抱着个茶重一脸神尊驾势，月弥翻了个白眼。[disapproval-qie]，我再活，能比得过你。无花果甚连个十年，连个果渣子都没扔下，你好意思说？上古眼睛眯了眯，望向月迷，勾了勾嘴角。你想要无花果？十几万年交情，给起壶呗，月弥振襟微坐，开始套交情，往前凑了凑？</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，音色清亮，整体表达较为平稳。她以略带调侃的语气说道：“上古抱着个茶重一脸神尊驾势，月弥翻了个白眼。” 话音刚落，便发出一声轻蔑的“切”声。随后语气转为略带不服气的争辩：“我再活，能比得过你。无花果甚连个十年，连个果渣子都没扔下，你好意思说？” 接着，她的语调变得柔和，带着一丝笑意继续说道：“上古眼睛眯了眯，望向月迷，勾了勾嘴角。你想要无花果？十几万年交情，给起壶呗。” 最后，她语气一转，变得认真而郑重：“月弥振襟微坐，开始套交情，往前凑了凑？”）</p><p>翻白眼后轻而短的一声切</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">disapproval-qie_05 · 1.28 秒</div>
+<audio controls preload="none" src="../media/dda7b732bbf6f61f666eae6b.mp3" aria-label="失败 disapproval-qie_05"></audio>
+<p>Yeah, [disapproval-qie] whatever.</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音低沉，语速缓慢，语气中带着明显的不耐烦。她轻蔑地切了一声，随后不情愿地说道：“Yeah, whatever.”）</p></details></div></div></section>
+<section id="disapproval-yi"><h2>disapproval-yi</h2><p class="muted"><strong>训练样本 794 条 · 第 92 / 94 名</strong></p><p class="muted">明确 7 · 存疑 3 · 未辨出 0</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">disapproval-yi_06 · 3.68 秒</div>
+<audio controls preload="none" src="../media/19a44cf8cf3ebe375f2d55cd.mp3" aria-label="成功 disapproval-yi_06"></audio>
+<p>[disapproval-yi]这裙子没救了。</p>
+<details><summary>剧本和听评备注</summary><p>（女子音调偏高，声音清亮，略带惊讶。她开口前发出一声表示厌恶的“咦”，随后语气中带着无奈和失望，语速平稳地说道：“这裙子没救了。”）</p><p>抱怨裙子之前拖长咦，音高上扬</p></details></div><div class="sample"><strong>失败</strong><p>本类 10 条中没有「未辨出」样本。</p></div></div></section>
+<section id="exhale"><h2>exhale</h2><p class="muted"><strong>训练样本 4,225 条 · 第 40 / 94 名</strong></p><p class="muted">明确 3 · 存疑 6 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">exhale_04 · 2.72 秒</div>
+<audio controls preload="none" src="../media/9b371e14eed73d6966100d66.mp3" aria-label="成功 exhale_04"></audio>
+<p>[exhale]! That was a close one.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带喘息。他先发出一声呼气，随后说道：&#x27;That was a close one.&#x27;）</p><p>一句好险之前清楚松一口气</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">exhale_02 · 5.76 秒</div>
+<audio controls preload="none" src="../media/af4b39a910e2dd40cdd76c73.mp3" aria-label="失败 exhale_02"></audio>
+<p>Make it happen. [exhale]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语气坚定。他说道：“Make it happen.” 说完后，发出一声呼气。）</p></details></div></div></section>
+<section id="gasp"><h2>gasp</h2><p class="muted"><strong>训练样本 21,200 条 · 第 7 / 94 名</strong></p><p class="muted">明确 3 · 存疑 5 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">gasp_03 · 3.2 秒</div>
+<audio controls preload="none" src="../media/0caeeb2c3de7a41d692630e2.mp3" aria-label="成功 gasp_03"></audio>
+<p>Wait, I just realized [gasp] I left my keys in the car.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮。她语气中带着一丝惊讶和急促，语速较快。在说出“Wait, I just realized”后，她突然倒吸一口凉气，随后继续说道：“I left my keys in the car.”）</p><p>realized 后瞬间倒吸一口气</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">gasp_06 · 11.52 秒</div>
+<audio controls preload="none" src="../media/cd563bf8f589eb0d41a7f44b.mp3" aria-label="失败 gasp_06"></audio>
+<p>听到这个不幸的消息[gasp]，我的心情一下子掉到了谷底，心里突然有种不好的预感，觉得以后会有可怕的事情发生。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，语速缓慢，情绪低落。他说道：听到这个不幸的消息，突然倒吸一口凉气，我的心情一下子掉到了谷底，心里突然有种不好的预感，觉得以后会有可怕的事情发生。）</p><p>念出突然倒吸一口凉气，实际只有普通换气</p></details></div></div></section>
+<section id="giggle"><h2>giggle</h2><p class="muted"><strong>训练样本 10,100 条 · 第 19 / 94 名</strong></p><p class="muted">明确 4 · 存疑 3 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">giggle_04 · 2.56 秒</div>
+<audio controls preload="none" src="../media/8ac16bb0a4d8eab3da73ceeb.mp3" aria-label="成功 giggle_04"></audio>
+<p>I like... [giggle] ...you too.</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮，音调偏高，语速平缓。她带着笑意说道：“I like...”话音未落，发出一声咯咯笑，随后语气柔和地继续说道：“...you too.”）</p><p>I like 后突然一串细而高的笑</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">giggle_09 · 3.68 秒</div>
+<audio controls preload="none" src="../media/63c9e9b2a5e46a0149a8fbbe.mp3" aria-label="失败 giggle_09"></audio>
+<p>你不信呐？Look，[giggle]，他们到哪去了？怎么啦？</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，音色清亮，整体语气轻松活泼。他先用略带调侃的语气说道：你不信呐？，随后发出一声咯咯笑，接着语气转为好奇，语速加快，说道：他们到哪去了？，最后声音略带惊讶地问：怎么啦？）</p></details></div></div></section>
+<section id="groan"><h2>groan</h2><p class="muted"><strong>训练样本 18,344 条 · 第 8 / 94 名</strong></p><p class="muted">明确 7 · 存疑 2 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">groan_09 · 3.52 秒</div>
+<audio controls preload="none" src="../media/9abb861f538605e2c1e824ec.mp3" aria-label="成功 groan_09"></audio>
+<p>[groan]！[groan]！大叔，你看看有几只手指啊？</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气中透着痛苦。他先是发出两声沉闷的呻吟，随后用虚弱而急切的语调说道：“大叔，你看看有几只手指啊？”）</p><p>叫大叔前一声低沉沙哑的啊</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">groan_04 · 3.52 秒</div>
+<audio controls preload="none" src="../media/ad36d74ebba92d668ed64627.mp3" aria-label="失败 groan_04"></audio>
+<p>Easy, Hawk! [groan] Book… book…</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮柔和。她用略带急促的语气说道：“Easy, Hawk!”，随后发出一声沉闷呻吟。接着，她语速缓慢，声音低沉地重复道：“Book… book…”。）</p><p>只有两次 book 的读音</p></details></div></div></section>
+<section id="grunt"><h2>grunt</h2><p class="muted"><strong>训练样本 10,093 条 · 第 20 / 94 名</strong></p><p class="muted">明确 4 · 存疑 3 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">grunt_06 · 2.24 秒</div>
+<audio controls preload="none" src="../media/07284d8a124db4ee4df1c52a.mp3" aria-label="成功 grunt_06"></audio>
+<p>啊！[grunt]</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是男性，声音低沉浑厚，音色粗犷有力。他突然发出一声短促的闷哼，紧接着又是一声短促的发力声。）</p><p>连续短促用力的喉音</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">grunt_08 · 6.08 秒</div>
+<audio controls preload="none" src="../media/19082ce2bfff1c5de79488d9.mp3" aria-label="失败 grunt_08"></audio>
+<p>轻也是五拳，重也是五拳，这么大块头挨不住啊，这拳不算啊！[grunt]一二三四。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速较快，语气中带着明显的不耐烦和一丝戏谑。他说道：“轻也是五拳，重也是五拳，这么大块头挨不住啊，这拳不算啊！”说话过程中，他发出一声闷哼声，随后迅速数道：“一二三四。”）</p><p>数拳前仅换气</p></details></div></div></section>
+<section id="hesitation-ah"><h2>hesitation-ah</h2><p class="muted"><strong>训练样本 1,894 条 · 第 63 / 94 名</strong></p><p class="muted">明确 4 · 存疑 3 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">hesitation-ah_05 · 4.64 秒</div>
+<audio controls preload="none" src="../media/89580a5412b239e518e313ca.mp3" aria-label="成功 hesitation-ah_05"></audio>
+<p>Regarding the missing funds, we are currently... [hesitation-ah] we are conducting an internal audit.</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体平稳。他用严肃而克制的语气说道：“Regarding the missing funds, we are currently...” 说到一半时，声音略带迟疑，发出一声“啊……”，随后继续说道：“we are conducting an internal audit.”）</p><p>停顿后啊一声，重新起句</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">hesitation-ah_10 · 2.24 秒</div>
+<audio controls preload="none" src="../media/4127151310c8913f7e456818.mp3" aria-label="失败 hesitation-ah_10"></audio>
+<p>[hesitation-ah]我也不太清楚。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音，音调偏高，音色柔和。说话人开口前迟疑了一下，随后用略带不确定的语气说道：“我也不太清楚。”）</p><p>用的是嗯</p></details></div></div></section>
+<section id="hesitation-hmm"><h2>hesitation-hmm</h2><p class="muted"><strong>训练样本 7,449 条 · 第 25 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">hesitation-hmm_01 · 8.96 秒</div>
+<audio controls preload="none" src="../media/f296272c61ca7d1739cbd405.mp3" aria-label="成功 hesitation-hmm_01"></audio>
+<p>[hesitation-hmm] I&#x27;ll just get the spicy beef noodles and an extra fried egg for tonight.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体音色浑厚。他开口前发出一声迟疑的‘嗯……’，随后语速平缓，语气平静地说道：“I&#x27;ll just get the spicy beef noodles and an extra fried egg for tonight.”）</p><p>点面前两段闭口长嗯</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">hesitation-hmm_09 · 4.16 秒</div>
+<audio controls preload="none" src="../media/b03575819111b4305cdbd621.mp3" aria-label="失败 hesitation-hmm_09"></audio>
+<p>特色菜？[hesitation-hmm]我建议你们试试松鼠桂鱼。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，声音清亮柔和。她用平静而自然的语气说道：“特色菜？”随后，说话人发出一声迟疑的“嗯……”，接着继续建议道：“我建议你们试试松鼠桂鱼。”）</p><p>推荐菜前的填充音偏啊</p></details></div></div></section>
+<section id="hesitation-uh"><h2>hesitation-uh</h2><p class="muted"><strong>训练样本 17,279 条 · 第 10 / 94 名</strong></p><p class="muted">明确 4 · 存疑 1 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">hesitation-uh_09 · 6.24 秒</div>
+<audio controls preload="none" src="../media/b880db6d74b2cad799e6af31.mp3" aria-label="成功 hesitation-uh_09"></audio>
+<p>晚饭做什么呢，[hesitation-uh] 不如就做个番茄炒蛋吧。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，声音清亮柔和。她用轻松自然的语气说道：晚饭做什么呢，呃……不如就做个番茄炒蛋吧。）</p><p>问晚饭后停顿，拖出呃才说番茄炒蛋</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">hesitation-uh_10 · 6.72 秒</div>
+<audio controls preload="none" src="../media/c36660e098943ac25e2e0455.mp3" aria-label="失败 hesitation-uh_10"></audio>
+<p>如果别的平台做得特别好的话，去创业了也很也、也很正常。[hesitation-uh]行了，不看了不看了</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调中等偏低，声音清晰，语速平稳。他用平静的语气说道：如果别的平台做得特别好的话，去创业了也很也、也很正常。在说到“也、也很正常”时，声音略带迟疑，发出了一声“呃……”。随后，他语气一转，带着些许无奈和放弃的情绪说道：行了，不看了不看了。）</p><p>重复也字，没有呃的填充音</p></details></div></div></section>
+<section id="hiccup"><h2>hiccup</h2><p class="muted"><strong>训练样本 2,065 条 · 第 59 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">hiccup_03 · 4.96 秒</div>
+<audio controls preload="none" src="../media/2ce70502e3d0474f1fd5b69c.mp3" aria-label="成功 hiccup_03"></audio>
+<p>I was so nervous I think I swallowed my gum... [hiccup] oh no, don&#x27;t tell me they&#x27;re starting.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，声音清亮，略带紧张感。她用略快的语速说道：“I was so nervous I think I swallowed my gum...” 话音刚落，她发出一声抽嗝，随后语气转为焦急，语速加快，带着明显的不安说道：“Oh no, don&#x27;t tell me they&#x27;re starting.”）</p><p>gum 后一记清脆上冲又猛停的嗝。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">hiccup_06 · 4.48 秒</div>
+<audio controls preload="none" src="../media/a24baf59ccb7b07b73145c92.mp3" aria-label="失败 hiccup_06"></audio>
+<p>刚才那口凉水灌得太猛了，[hiccup] 感觉这一下午都好不了了。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音低沉，略带沙哑，语速缓慢，情绪平静。她说道：“刚才那口凉水灌得太猛了，”话音刚落，发出一声抽嗝，随后继续说道：“感觉这一下午都好不了了。”）</p><p>两句之间只有停顿。</p></details></div></div></section>
+<section id="hiss"><h2>hiss</h2><p class="muted"><strong>训练样本 6,711 条 · 第 28 / 94 名</strong></p><p class="muted">明确 3 · 存疑 2 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">hiss_06 · 4.8 秒</div>
+<audio controls preload="none" src="../media/08bcf1b546fcdde487b221e8.mp3" aria-label="成功 hiss_06"></audio>
+<p>你轻点儿，[hiss]，这药水碰到伤口真刺激。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语速平缓。他轻声说道：&quot;你轻点儿，&quot;随后发出一声嘶声，接着继续说道：&quot;这药水碰到伤口真刺激。&quot;）</p><p>轻点儿后有尖细的嘶气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">hiss_04 · 3.2 秒</div>
+<audio controls preload="none" src="../media/700267b97d43f8c54eac70f2.mp3" aria-label="失败 hiss_04"></audio>
+<p>[hiss] Shoot, that pan is a lot hotter than I thought.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮。她开口前发出一声嘶声，随后略带惊讶地说道：“Shoot, that pan is a lot hotter than I thought.”）</p><p>只有 shoot 的起始辅音。</p></details></div></div></section>
+<section id="hum"><h2>hum</h2><p class="muted"><strong>训练样本 4,533 条 · 第 39 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">hum_03 · 5.44 秒</div>
+<audio controls preload="none" src="../media/6441e426370700738db93b74.mp3" aria-label="成功 hum_03"></audio>
+<p>How does that tune go again? [hum] Something like that.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，音色柔和。她用轻松随意的语气说道：“How does that tune go again?” 随后在说话过程中发出了一声哼唱，接着继续说道：“Something like that.”）</p><p>一串闭口鼻音有明显旋律。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">hum_06 · 4.48 秒</div>
+<audio controls preload="none" src="../media/f5d2e0b0e6f395c846040857.mp3" aria-label="失败 hum_06"></audio>
+<p>唔怪得嫲嫲叫我买咁多餸啦。[hum]哎！</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，语速平稳。她说道：唔怪得嫲嫲叫我买咁多餸啦。在说话过程中，她发出一声哼唱，随后语气略带感叹地说道：哎！）</p><p>背景有配乐，人声是疑问的啊。</p></details></div></div></section>
+<section id="inhale"><h2>inhale</h2><p class="muted"><strong>训练样本 62,347 条 · 第 3 / 94 名</strong></p><p class="muted">明确 5 · 存疑 4 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">inhale_07 · 8.64 秒</div>
+<audio controls preload="none" src="../media/c7e4a78387d925b7648d131a.mp3" aria-label="成功 inhale_07"></audio>
+<p>演出时好不容易敲开贾家的门，走进客厅就看见了摔在地上的电视机，[inhale]这是刚才那声巨响的来源。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮，语速平稳，语气平静。她说道：“演出时好不容易敲开贾家的门，走进客厅就看见了摔在地上的电视机，”随后吸了一口气，继续说道：“这是刚才那声巨响的来源。”）</p><p>门、电视机后都能听到吸气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">inhale_08 · 4.96 秒</div>
+<audio controls preload="none" src="../media/4cc1e0c0c620d73a06e2b3b3.mp3" aria-label="失败 inhale_08"></audio>
+<p>我会赚到所有能赚到的摩拉，要问为什么的话[inhale]，因为摩拉就在那。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音沉稳清晰。他语气坚定地说道：我会赚到所有能赚到的摩拉，要问为什么的话。在说到“为什么的话”之后，他吸了一口气，随后继续说道：因为摩拉就在那。）</p><p>只有停顿，未听出吸气。</p></details></div></div></section>
+<section id="kiss"><h2>kiss</h2><p class="muted"><strong>训练样本 1,375 条 · 第 70 / 94 名</strong></p><p class="muted">明确 0 · 存疑 1 · 未辨出 9</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">kiss_05 · 4.48 秒</div>
+<audio controls preload="none" src="../media/3566f9a3549eebf8199ea9aa.mp3" aria-label="失败 kiss_05"></audio>
+<p>Sleep tight, sweetie. [kiss]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，语速缓慢，语气平静而温柔。他轻声说道：“Sleep tight, sweetie.” 说完后，发出一声吧唧亲吻声。）</p><p>长嗯声和低频杂音，没有亲嘴的爆破声。</p></details></div></div></section>
+<section id="laugh"><h2>laugh</h2><p class="muted"><strong>训练样本 77,457 条 · 第 1 / 94 名</strong></p><p class="muted">明确 5 · 存疑 3 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">laugh_06 · 62.08 秒</div>
+<audio controls preload="none" src="../media/b8555139d5490cb42c5eb70a.mp3" aria-label="成功 laugh_06"></audio>
+<p>涂在他脸上。[laugh]哎呀，[laugh]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平稳。他说道：涂在他脸上。随后发出一声常规笑。接着，他发出一声常规笑，语气中带着明显的戏谑和得意。）</p><p>脸上后清晰大笑，随后卡成持续数十秒的高频哒哒声。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">laugh_08 · 5.6 秒</div>
+<audio controls preload="none" src="../media/7e94788929e5d4962e24bec3.mp3" aria-label="失败 laugh_08"></audio>
+<p>重点是在同事面前出了口恶气。[laugh]你看杜岩的脸色啊，都黑了。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平稳，语气中带着一丝得意。他说道：“重点是在同事面前出了口恶气。”话音刚落，他忍不住笑了一声，随即继续说道：“你看杜岩的脸色啊，都黑了。”）</p><p>恶气后仅吸气。</p></details></div></div></section>
+<section id="laughing"><h2>laughing</h2><p class="muted"><strong>训练样本 16,085 条 · 第 12 / 94 名</strong></p><p class="muted">明确 0 · 存疑 4 · 未辨出 6</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">laughing_04 · 1.44 秒</div>
+<audio controls preload="none" src="../media/1e53e7caec75da20c8445083.mp3" aria-label="失败 laughing_04"></audio>
+<p>&lt;laughing&gt;We&#x27;re gonna lead!&lt;/laughing&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音清亮，情绪兴奋。他带着笑意说道：“We&#x27;re gonna lead!”）</p><p>拖长音喊出来。</p></details></div></div></section>
+<section id="lick"><h2>lick</h2><p class="muted"><strong>训练样本 777 条 · 第 94 / 94 名</strong></p><p class="muted">明确 0 · 存疑 2 · 未辨出 8</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">lick_01 · 3.68 秒</div>
+<audio controls preload="none" src="../media/b8c936aa26ce0d797eea5078.mp3" aria-label="失败 lick_01"></audio>
+<p>[lick] Hmm, cherry.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音柔和。他先发出一声舔舐声，随后用平静的语气说道：&quot;Hmm, cherry.&quot;）</p><p>吸鼻后轻哼。</p></details></div></div></section>
+<section id="lip_smack"><h2>lip_smack</h2><p class="muted"><strong>训练样本 9,017 条 · 第 23 / 94 名</strong></p><p class="muted">明确 4 · 存疑 2 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">lip_smack_05 · 3.84 秒</div>
+<audio controls preload="none" src="../media/c45ca58749de6148c6dc2cdd.mp3" aria-label="成功 lip_smack_05"></audio>
+<p>[lip_smack] This actually tastes decent!</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体清晰。咂嘴一声后，他语气中带着一丝意外和惊喜，语速平稳地说道：“This actually tastes decent!”）</p><p>开口前多次清脆的吧唧声。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">lip_smack_07 · 6.88 秒</div>
+<audio controls preload="none" src="../media/6de15d734767cc433effca10.mp3" aria-label="失败 lip_smack_07"></audio>
+<p>[lip_smack]这个排骨炖得真烂乎，再撒点葱花就行了。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音柔和，音调偏高，语速平缓。她咂了咂嘴，随后说道：“这个排骨炖得真烂乎，再撒点葱花就行了。”）</p><p>开头是嗯。</p></details></div></div></section>
+<section id="lip_trill"><h2>lip_trill</h2><p class="muted"><strong>训练样本 962 条 · 第 82 / 94 名</strong></p><p class="muted">明确 0 · 存疑 1 · 未辨出 9</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">lip_trill_04 · 3.84 秒</div>
+<audio controls preload="none" src="../media/14b41252310464da56df840e.mp3" aria-label="失败 lip_trill_04"></audio>
+<p>Let&#x27;s start [lip_trill] I&#x27;m bored</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音低沉，整体语速缓慢，语气平淡。他用平静的语调说道：“Let&#x27;s start”，随后发出一声闭口双唇纯吹气声，接着继续说道：“I&#x27;m bored”。）</p><p>开头重吸鼻。</p></details></div></div></section>
+<section id="mock_kiss"><h2>mock_kiss</h2><p class="muted"><strong>训练样本 1,449 条 · 第 67 / 94 名</strong></p><p class="muted">明确 0 · 存疑 2 · 未辨出 8</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">mock_kiss_08 · 4.8 秒</div>
+<audio controls preload="none" src="../media/65be02b3a1485f223bd40d25.mp3" aria-label="失败 mock_kiss_08"></audio>
+<p>乖乖听外公话，[mock_kiss]妈妈周末就回来接你。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮柔和，音调偏高，语速平缓，语气温柔。她用平静而亲切的语调说道：“乖乖听外公话。”随后发出一声飞吻声，接着继续说道：“妈妈周末就回来接你。”）</p><p>话间一声嗯。</p></details></div></div></section>
+<section id="mumbling"><h2>mumbling</h2><p class="muted"><strong>训练样本 1,427 条 · 第 69 / 94 名</strong></p><p class="muted">明确 1 · 存疑 4 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">mumbling_05 · 5.44 秒</div>
+<audio controls preload="none" src="../media/94a47e983e7db2c16cd2e724.mp3" aria-label="成功 mumbling_05"></audio>
+<p>&lt;mumbling&gt;Just put the coffee down and turn off that awful bright light right this second&lt;/mumbling&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是中年男性，声音低沉，略带沙哑，整体语速缓慢，语气中透露出明显的疲惫与烦躁。他含糊咕哝着说道：“Just put the coffee down and turn off that awful bright light right this second。”）</p><p>低声抱怨，句首词连成一团。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">mumbling_01 · 3.68 秒</div>
+<audio controls preload="none" src="../media/536cfbf04f4c4518b29042d5.mp3" aria-label="失败 mumbling_01"></audio>
+<p>&lt;mumbling&gt;And that&#x27;s um that&#x27;s that and that&#x27;s um...&lt;/mumbling&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音略带沙哑，整体柔和。他含糊咕哝着说道：“And that&#x27;s um that&#x27;s that and that&#x27;s um...”）</p><p>有重复和 um，发音依然清楚。</p></details></div></div></section>
+<section id="nose_blowing"><h2>nose_blowing</h2><p class="muted"><strong>训练样本 824 条 · 第 91 / 94 名</strong></p><p class="muted">明确 1 · 存疑 6 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">nose_blowing_06 · 6.56 秒</div>
+<audio controls preload="none" src="../media/e2dcaed942453f250ef8bec6.mp3" aria-label="成功 nose_blowing_06"></audio>
+<p>[nose_blowing]真对不起，最近换季老是过敏，不太舒服。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音略带沙哑，音调偏低，整体柔和。说话人先发出一声擤鼻涕声，随后用略带歉意的语气说道：“真对不起，最近换季老是过敏，不太舒服。”）</p><p>开头连续有力喷鼻声，后面两声渐轻。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">nose_blowing_10 · 4.64 秒</div>
+<audio controls preload="none" src="../media/18b2564c6f80972ea771d0c6.mp3" aria-label="失败 nose_blowing_10"></audio>
+<p>抱歉，我受凉了。[nose_blowing]</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音略带沙哑，语速缓慢，情绪平静。她轻声说道：“抱歉，我受凉了。”说完后，发出一声擤鼻涕的声音。）</p><p>末尾像两声嘘。</p></details></div></div></section>
+<section id="pant"><h2>pant</h2><p class="muted"><strong>训练样本 9,440 条 · 第 22 / 94 名</strong></p><p class="muted">明确 5 · 存疑 4 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">pant_04 · 3.68 秒</div>
+<audio controls preload="none" src="../media/5664eb1a74e16e9d1f562726.mp3" aria-label="成功 pant_04"></audio>
+<p>Aah! [pant] MAN 1: Amazing.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体音色浑厚。说话人语气中带着明显的喘息，似乎刚经历剧烈运动或紧张情境。在说出“Amazing”之前，可以听到他急促的喘息声，声音中透露出疲惫与激动交织的情绪。他以缓慢而坚定的语速说出这句话，语调中带着一丝惊叹与释然，仿佛在经历某种挑战后的感慨。）</p><p>连续几声费力的哈气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">pant_03 · 24.16 秒</div>
+<audio controls preload="none" src="../media/24e850e9a73a64a2da194b64.mp3" aria-label="失败 pant_03"></audio>
+<p>Good news! [pant]</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮。她用兴奋而急促的语气说道：“Good news!” 说完后，连续发出两声急促的喘息声。）</p><p>Good news 后是机械鼓点反复，听不到喘气。</p></details></div></div></section>
+<section id="question-ah"><h2>question-ah</h2><p class="muted"><strong>训练样本 3,183 条 · 第 50 / 94 名</strong></p><p class="muted">明确 7 · 存疑 2 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">question-ah_08 · 5.76 秒</div>
+<audio controls preload="none" src="../media/45c651e60ccdb2e03ea4b206.mp3" aria-label="成功 question-ah_08"></audio>
+<p>你说这条鱼三十？[question-ah]这条明明翻着肚子快不行了吧，三十？</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，情绪激动。她快速说道：你说这条鱼三十？啊，这条明明翻着肚子快不行了吧，三十？）</p><p>三十后上扬的啊有明显反问语气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">question-ah_06 · 6.24 秒</div>
+<audio controls preload="none" src="../media/e62614ffabc9c953cfa6aa63.mp3" aria-label="失败 question-ah_06"></audio>
+<p>[question-ah]你昨天把所有的数据报表全都重新核对了一遍？</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，音色清亮柔和。她开口前先发出一声升调的疑惑声，随后用略带惊讶的语气说道：“你昨天把所有的数据报表全都重新核对了一遍？”）</p><p>直接从你昨天开始，没有啊。</p></details></div></div></section>
+<section id="question-ei"><h2>question-ei</h2><p class="muted"><strong>训练样本 3,179 条 · 第 51 / 94 名</strong></p><p class="muted">明确 4 · 存疑 2 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">question-ei_10 · 5.12 秒</div>
+<audio controls preload="none" src="../media/420a47e87acfaf654f6560c0.mp3" aria-label="成功 question-ei_10"></audio>
+<p>她答应我了...[question-ei]她刚才是不是点头了？</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，情绪激动。她先用略带喘息的声音说道：“她答应我了……”随后发出一声升调疑惑的“诶？”，接着语速加快，语气中带着难以置信的激动，继续说道：“她刚才是不是点头了？”）</p><p>答应我了之后独立上扬的诶。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">question-ei_07 · 7.36 秒</div>
+<audio controls preload="none" src="../media/1f8d091e5b9a9f627cb4b6f6.mp3" aria-label="失败 question-ei_07"></audio>
+<p>就剩这些啦？[question-ei]你这里竟然没有玫瑰卖吗，我还以为你什么都有呢。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，声音清亮柔和。她以略带惊讶和失望的语气说道：“就剩这些啦？”随后语气转为疑惑，用上扬的语调“嗯？”了一声，接着继续说道：“你这里竟然没有玫瑰卖吗，我还以为你什么都有呢。”）</p><p>问调明确，发的是嗯。</p></details></div></div></section>
+<section id="question-hmm"><h2>question-hmm</h2><p class="muted"><strong>训练样本 3,113 条 · 第 52 / 94 名</strong></p><p class="muted">明确 7 · 存疑 2 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">question-hmm_10 · 2.88 秒</div>
+<audio controls preload="none" src="../media/59de215a2457e16e5521e150.mp3" aria-label="成功 question-hmm_10"></audio>
+<p>烦死了，这首歌的调子一直在脑子里[question-hmm]就是想不起来名字。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调中等偏低，声音清晰，略带一丝烦躁。他语速平稳，语气中透露出明显的无奈和抓狂。说到后半句时，声音略微上扬，表现出一种困惑和努力回想的状态。在“脑子里”之后，他发出一声升调的“嗯？”，像是在思考中寻求答案。）</p><p>脑子里之后有两声疑问鼻音。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">question-hmm_04 · 3.2 秒</div>
+<audio controls preload="none" src="../media/b8fe8421eb2a881713758710.mp3" aria-label="失败 question-hmm_04"></audio>
+<p>Yeah, give him space. Let Rami find his own voice, [question-hmm]?</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平缓，语气沉稳。他说道：“Yeah, give him space. Let Rami find his own voice,” 说完后，用上扬的语调‘嗯？’了一声。）</p><p>连贯说话，没嗯声。</p></details></div></div></section>
+<section id="question-huh"><h2>question-huh</h2><p class="muted"><strong>训练样本 2,831 条 · 第 54 / 94 名</strong></p><p class="muted">明确 3 · 存疑 4 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">question-huh_07 · 1.6 秒</div>
+<audio controls preload="none" src="../media/92059881f31223987d78a5e4.mp3" aria-label="成功 question-huh_07"></audio>
+<p>So it&#x27;s coming, [question-huh]?</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气中带着一丝紧张与不确定。他缓缓说道：“So it&#x27;s coming, huh?” 话音刚落，随即用上扬的语调发出一声‘嗯？’，像是在确认刚刚听到的信息。）</p><p>coming 后短促 huh 追问。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">question-huh_06 · 3.36 秒</div>
+<audio controls preload="none" src="../media/6218c5e3bd379b2111444289.mp3" aria-label="失败 question-huh_06"></audio>
+<p>[question-huh] What? Why are you carrying condoms in your bag?</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清晰，音调偏高，音色清亮。她先用上扬的语调发出一声‘嗯？’，随后语气略带惊讶地说道：‘Why are you carrying condoms in your bag?’）</p><p>开头是哦。</p></details></div></div></section>
+<section id="question-oh"><h2>question-oh</h2><p class="muted"><strong>训练样本 1,606 条 · 第 66 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">question-oh_07 · 5.92 秒</div>
+<audio controls preload="none" src="../media/7fc51fd5c24c0399ff7b89cf.mp3" aria-label="成功 question-oh_07"></audio>
+<p>这门禁卡是只在这栋楼管用，[question-oh]还是小区大门也能刷？</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音，音调偏高，音色清亮柔和。她用平静的语气说道：“这门禁卡是只在这栋楼管用，”随后发出一声升调疑惑的“哦？”，接着继续说道：“还是小区大门也能刷？”）</p><p>管用后单独上扬的哦。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">question-oh_04 · 5.28 秒</div>
+<audio controls preload="none" src="../media/eb1b0a91a5e9a49b0837e1e0.mp3" aria-label="失败 question-oh_04"></audio>
+<p>This hallmark looks like early 18th-century English [question-oh] but the finial is completely different</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是中年男性，声音低沉，语速平稳，语气冷静。他说道：&#x27;This hallmark looks like early 18th-century English&#x27;，在句末用上扬的语调发出一声&#x27;哦？&#x27;，随后继续说道：&#x27;but the finial is completely different&#x27;。）</p><p>English 后仅吸气。</p></details></div></div></section>
+<section id="question-yi"><h2>question-yi</h2><p class="muted"><strong>训练样本 1,689 条 · 第 65 / 94 名</strong></p><p class="muted">明确 9 · 存疑 0 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">question-yi_09 · 4.48 秒</div>
+<audio controls preload="none" src="../media/2d2287566dbded8c92009a3a.mp3" aria-label="成功 question-yi_09"></audio>
+<p>[question-yi]什么时候弄的？</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音，音调偏高，音色柔和，略带疑惑。说话人先发出一声升调的‘咦？’，随后用平静的语气说道：‘什么时候弄的？’）</p><p>开头气声里有疑惑的咦。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">question-yi_04 · 4.48 秒</div>
+<audio controls preload="none" src="../media/e03f1ab83a770f20f9746190.mp3" aria-label="失败 question-yi_04"></audio>
+<p>呀我的天[question-yi]我毛概居然上了九十？</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，声音清亮。她以略带惊讶和难以置信的语气说道：“呀我的天。”随后，她用升调疑惑地发出一声“咦？”，接着语速加快，情绪明显激动起来，继续说道：“我毛概居然上了九十？”）</p><p>听到的是诶。</p></details></div></div></section>
+<section id="rapid_breath"><h2>rapid_breath</h2><p class="muted"><strong>训练样本 2,345 条 · 第 56 / 94 名</strong></p><p class="muted">明确 2 · 存疑 3 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">rapid_breath_07 · 7.04 秒</div>
+<audio controls preload="none" src="../media/ad6e8d99cd5def56ddee32e2.mp3" aria-label="成功 rapid_breath_07"></audio>
+<p>[rapid_breath]文哥你还好吗？</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气中透着紧张与关切。他急促地呼吸着，随后开口问道：&#x27;文哥你还好吗？&#x27;）</p><p>还好吗后多次急促换气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">rapid_breath_10 · 4.32 秒</div>
+<audio controls preload="none" src="../media/5771ec3f270ddad0fef81549.mp3" aria-label="失败 rapid_breath_10"></audio>
+<p>你老爸，你老爸，你怎么样？[rapid_breath]阿妙。[rapid_breath]阿妙。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，情绪紧张。他急促地喊道：你老爸，你老爸，你怎么样？随后发出一声急促呼吸，声音颤抖着呼唤：阿妙。紧接着又是一声急促呼吸，他继续颤抖着喊：阿妙。）</p><p>主要在喊叫。</p></details></div></div></section>
+<section id="raspberry"><h2>raspberry</h2><p class="muted"><strong>训练样本 880 条 · 第 86 / 94 名</strong></p><p class="muted">明确 0 · 存疑 2 · 未辨出 8</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">raspberry_10 · 4.16 秒</div>
+<audio controls preload="none" src="../media/9d1618148cc339d82e178846.mp3" aria-label="失败 raspberry_10"></audio>
+<p>[raspberry]略略略，我不睡！</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是音调偏高的儿童，声音清亮，情绪活泼。在说出“略略略，我不睡！”之前，先发出一阵淘气的噗声。随后，以轻快的语调说出“略略略”，语气中带着明显的撒娇和顽皮。接着，语速稍快地强调“我不睡”，声音略带稚气，表现出不想睡觉的抗拒情绪。）</p><p>清楚地念略略略。</p></details></div></div></section>
+<section id="response-ah"><h2>response-ah</h2><p class="muted"><strong>训练样本 1,904 条 · 第 62 / 94 名</strong></p><p class="muted">明确 8 · 存疑 2 · 未辨出 0</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">response-ah_04 · 6.4 秒</div>
+<audio controls preload="none" src="../media/8c732fa91d1ea69f8fcac28a.mp3" aria-label="成功 response-ah_04"></audio>
+<p>Yes, I think we have enough firewood now. [response-ah] I see what you meant.</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体语速平缓，语气平静。他用平稳的语调说道：“Yes, I think we have enough firewood now.” 说话过程中，他发出一声平调的“啊”，随后继续说道：“I see what you meant.”）</p><p>I see 前的啊带恍然大悟感。</p></details></div><div class="sample"><strong>失败</strong><p>本类 10 条中没有「未辨出」样本。</p></div></div></section>
+<section id="response-hmm"><h2>response-hmm</h2><p class="muted"><strong>训练样本 10,151 条 · 第 17 / 94 名</strong></p><p class="muted">明确 4 · 存疑 5 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">response-hmm_10 · 12.8 秒</div>
+<audio controls preload="none" src="../media/dec013775e20c25e0516058f.mp3" aria-label="成功 response-hmm_10"></audio>
+<p>你愿意帮我吗？[response-hmm]为了五、为了五枚太空兵，我愿意帮你。那就行，我告诉你不许坑我。[response-hmm]，为了五枚太空币绝对不会坑你。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮，语速平稳，表达自然。她用商量的语气问道：你愿意帮我吗？随后，她用肯定的语调回应：嗯，为了五、为了五枚太空币，我愿意帮你。那就行，我告诉你不许坑我。说到这句时，她的语气变得认真而坚定。接着，她再次应答：嗯，为了五枚太空币绝对不会坑你。在两次说话之间，她都发出了一声降调的嗯，表示应答。）</p><p>两次问答都有清晰肯定的嗯。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">response-hmm_05 · 5.12 秒</div>
+<audio controls preload="none" src="../media/403a3f0a1791ab568fa2a19c.mp3" aria-label="失败 response-hmm_05"></audio>
+<p>[response-hmm]. Same over at Artwood &amp; Sons. Pay one grunt, buy five bots, easy math.</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏低，声音沉稳清晰。她以平静而略带自信的语气说道：“Same over at Artwood &amp; Sons. Pay one grunt, buy five bots, easy math.” 说话过程中语速平稳，句尾语调自然下降，表达出一种轻松的算计感。）</p><p>只听见英文台词。</p></details></div></div></section>
+<section id="response-oh"><h2>response-oh</h2><p class="muted"><strong>训练样本 3,583 条 · 第 46 / 94 名</strong></p><p class="muted">明确 8 · 存疑 0 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">response-oh_01 · 8.48 秒</div>
+<audio controls preload="none" src="../media/f9502c7637ddcd13b0b95f7d.mp3" aria-label="成功 response-oh_01"></audio>
+<p>[response-oh], that could be anyone&#x27;s. Fine. It looks a bit like mine. It&#x27;s mine. But how?</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体音色浑厚。他开口前发出一声降调的‘哦’，随后语气略显迟疑地说道：‘那可能是任何人的。’稍作停顿后，他语气中带着一丝不确定继续说：‘好吧，看起来有点像我的。’话音刚落，他的语气突然变得肯定，声音略微提高：‘是我的。’最后，他带着困惑和难以置信的语气低声说道：‘但是，怎么会这样？’）</p><p>开头连声哦哦哦接话。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">response-oh_07 · 9.92 秒</div>
+<audio controls preload="none" src="../media/12c67ee3506cdbb4a902793a.mp3" aria-label="失败 response-oh_07"></audio>
+<p>哎哎，老婆，你怎么也在这开了一个房间？[response-oh]我突然发现我好需要你。哎哎哎，老婆，你别闹了，我只有一个多钟头。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语速平稳。他开口说道：哎哎，老婆，你怎么也在这开了一个房间？随后，女子用柔和而略带激动的声音回应：我突然发现我好需要你。男子语气略显慌张，语速加快，连忙说道：哎哎哎，老婆，你别闹了，我只有一个多钟头。）</p><p>小声叫哎哎。</p></details></div></div></section>
+<section id="retch"><h2>retch</h2><p class="muted"><strong>训练样本 1,296 条 · 第 73 / 94 名</strong></p><p class="muted">明确 5 · 存疑 5 · 未辨出 0</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">retch_05 · 6.56 秒</div>
+<audio controls preload="none" src="../media/be31803a73fdfb2738a5ce2c.mp3" aria-label="成功 retch_05"></audio>
+<p>I can&#x27;t take this, [retch]</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音略带颤抖，情绪紧张且难以忍受。她用急促而断续的语气说道：“I can&#x27;t take this”，话音刚落，便发出一声干呕。）</p><p>连续多次卡喉呃声伴抽气。</p></details></div><div class="sample"><strong>失败</strong><p>本类 10 条中没有「未辨出」样本。</p></div></div></section>
+<section id="roar"><h2>roar</h2><p class="muted"><strong>训练样本 1,140 条 · 第 75 / 94 名</strong></p><p class="muted">明确 3 · 存疑 4 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">roar_06 · 6.56 秒</div>
+<audio controls preload="none" src="../media/9f1f2cce16413caf940e8772.mp3" aria-label="成功 roar_06"></audio>
+<p>[roar]啊，愤怒中的吉鲁普猛的一声嘶吼，他发狂着，他什么也不顾了。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，音色粗犷，情绪激动。他发出一声咆哮，随后语速加快，语气急促而愤怒地说道：“啊，愤怒中的吉鲁普猛的一声嘶吼，他发狂着，他什么也不顾了。”）</p><p>开头一声低沉粗糙的怒吼。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">roar_10 · 31.04 秒</div>
+<audio controls preload="none" src="../media/295abeea6c50c01e76320d0e.mp3" aria-label="失败 roar_10"></audio>
+<p>小心！[roar]嘿！</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音略带紧张感，整体清晰。他突然大喊一声“小心！”，紧接着发出一声咆哮，随后语气急促地喊道：“嘿！”）</p><p>哈哈笑陷入单音循环。</p></details></div></div></section>
+<section id="satisfaction-ah"><h2>satisfaction-ah</h2><p class="muted"><strong>训练样本 1,448 条 · 第 68 / 94 名</strong></p><p class="muted">明确 7 · 存疑 2 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">satisfaction-ah_10 · 3.84 秒</div>
+<audio controls preload="none" src="../media/7e1028862e7999a0dff64775.mp3" aria-label="成功 satisfaction-ah_10"></audio>
+<p>[satisfaction-ah]太舒服了这感觉。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体柔和。他开口前发出一声满足的长叹，随后用轻松而舒缓的语气说道：“太舒服了这感觉。”）</p><p>开头舒缓的啊拖着长气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">satisfaction-ah_03 · 3.36 秒</div>
+<audio controls preload="none" src="../media/f2dbe0227fcbe7ad325c9390.mp3" aria-label="失败 satisfaction-ah_03"></audio>
+<p>[satisfaction-ah] Finally, the weekend is here. Let&#x27;s binge-watch something!</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体清晰。说话人开口前发出一声满足的长叹，随后用轻松愉快的语气说道：“Finally, the weekend is here. Let&#x27;s binge-watch something!”）</p></details></div></div></section>
+<section id="satisfaction-hmm"><h2>satisfaction-hmm</h2><p class="muted"><strong>训练样本 2,336 条 · 第 57 / 94 名</strong></p><p class="muted">明确 4 · 存疑 4 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">satisfaction-hmm_08 · 7.68 秒</div>
+<audio controls preload="none" src="../media/653061a87dacabe7f424a104.mp3" aria-label="成功 satisfaction-hmm_08"></audio>
+<p>[satisfaction-hmm]这味道真是绝了，汤头醇厚，牛杂软烂入味。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平缓，语气中带着明显的满足感。他先是发出一声满足的“嗯～”，随后说道：“这味道真是绝了，汤头醇厚，牛杂软烂入味。”）</p><p>句首绵长的嗯有享受的味道。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">satisfaction-hmm_05 · 4.32 秒</div>
+<audio controls preload="none" src="../media/744ad779c6aaca392da407cb.mp3" aria-label="失败 satisfaction-hmm_05"></audio>
+<p>This, [satisfaction-hmm]is exactly what I needed after that deal closed.</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体语速缓慢，语气中带着明显的放松与满足感。他缓缓说道：&#x27;This, &#x27;，随后发出一声表达满足的&#x27;嗯～&#x27;，接着继续说道：&#x27;is exactly what I needed after that deal closed.&#x27;）</p><p>整句无嗯声。</p></details></div></div></section>
+<section id="scoff"><h2>scoff</h2><p class="muted"><strong>训练样本 10,131 条 · 第 18 / 94 名</strong></p><p class="muted">明确 5 · 存疑 2 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">scoff_01 · 3.2 秒</div>
+<audio controls preload="none" src="../media/19cb07ca6e8a222834f18f2c.mp3" aria-label="成功 scoff_01"></audio>
+<p>More talking? [scoff]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，语速缓慢，语气中带着明显的怀疑与不屑。他开口说道：“More talking?” 话音刚落，便发出一声短促的嗤笑。）</p><p>More talking 后短促带笑的气声</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">scoff_02 · 5.76 秒</div>
+<audio controls preload="none" src="../media/c2d4900a3e2a7edf91b2d2b0.mp3" aria-label="失败 scoff_02"></audio>
+<p>This isn&#x27;t funny! [scoff] This may be my only chance to do this and I&#x27;m not going to let you ruin it.</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，情绪激动。她语气急促，语速较快，带有明显的紧张和不满。说话人带着怒气说道：“This isn&#x27;t funny!” 嗤笑一声后，语气更加坚定，继续说道：“This may be my only chance to do this and I&#x27;m not going to let you ruin it.”）</p></details></div></div></section>
+<section id="scream"><h2>scream</h2><p class="muted"><strong>训练样本 7,437 条 · 第 26 / 94 名</strong></p><p class="muted">明确 6 · 存疑 3 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">scream_01 · 11.68 秒</div>
+<audio controls preload="none" src="../media/b055e50f55aba87c86d412f6.mp3" aria-label="成功 scream_01"></audio>
+<p>[scream] You said the contents needed a little fine-tuning, right? That strange water that you gave all of us, I didn&#x27;t drink a drop of it.</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音，音调偏高，音色清亮，情绪紧张，语速较快，语气中带有明显的惊恐与急切。她开口前发出一声尖锐的尖叫，随后迅速转入急促的说话状态。她带着颤抖的语气说道：“You said the contents needed a little fine-tuning, right? That strange water that you gave all of us, I didn&#x27;t drink a drop of it.”）</p><p>开头尖声拉高，接近破音</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">scream_04 · 4.0 秒</div>
+<audio controls preload="none" src="../media/46809d0cdb48166f84fcb7e5.mp3" aria-label="失败 scream_04"></audio>
+<p>Get it off of me, get it off of me right now! [scream] I can feel it crawling</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，音色略带沙哑，情绪紧张。他语速急促，语气中充满惊恐与挣扎。他大声喊道：&#x27;Get it off of me, get it off of me right now!&#x27; 话音未落，他发出一声尖叫，随后惊恐地喊道：&#x27;I can feel it crawling!&#x27;）</p><p>末句提高嗓门，没独立尖叫</p></details></div></div></section>
+<section id="shouting"><h2>shouting</h2><p class="muted"><strong>训练样本 31,771 条 · 第 5 / 94 名</strong></p><p class="muted">明确 9 · 存疑 1 · 未辨出 0</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">shouting_04 · 9.76 秒</div>
+<audio controls preload="none" src="../media/59616d4656e412d731e88740.mp3" aria-label="成功 shouting_04"></audio>
+<p>&lt;shouting&gt;Let&#x27;s go.&lt;/shouting&gt; I&#x27;ve been dreaming about doing this for two years. After doing the backflip last year on that rail, here it is a year later. &lt;shouting&gt;Let&#x27;s go.&lt;/shouting&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，情绪激动。他大喊着说道：“Let&#x27;s go.” 随后语速平稳地继续说道：“I&#x27;ve been dreaming about doing this for two years. After doing the backflip last year on that rail, here it is a year later.” 说到结尾时，他再次大喊着说道：“Let&#x27;s go.”）</p><p>开头高声喊出 Lets go，后文仍持续喊叫。</p></details></div><div class="sample"><strong>失败</strong><p>本类 10 条中没有「未辨出」样本。</p></div></div></section>
+<section id="shush"><h2>shush</h2><p class="muted"><strong>训练样本 6,826 条 · 第 27 / 94 名</strong></p><p class="muted">明确 7 · 存疑 1 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">shush_07 · 2.56 秒</div>
+<audio controls preload="none" src="../media/f8e4444eae030ccf8a8b7478.mp3" aria-label="成功 shush_07"></audio>
+<p>[shush]，你听，好像有人在外面说话。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮，音调偏高，语速平缓，语气中带着一丝紧张与警觉。她开口前发出一声嘘声，示意安静，随后轻声说道：“你听，好像有人在外面说话。”）</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">shush_08 · 2.72 秒</div>
+<audio controls preload="none" src="../media/aaf7edd93c493d8fb9625c7f.mp3" aria-label="失败 shush_08"></audio>
+<p>哎小点声，[shush]，老师看过来了！</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮柔和。她用略带紧张的语气说道：“哎小点声，”，随后发出一声要求安静的嘘声，接着继续说道：“老师看过来了！”）</p><p>小点声后是短促哈气。</p></details></div></div></section>
+<section id="sigh"><h2>sigh</h2><p class="muted"><strong>训练样本 65,111 条 · 第 2 / 94 名</strong></p><p class="muted">明确 4 · 存疑 0 · 未辨出 6</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">sigh_07 · 8.64 秒</div>
+<audio controls preload="none" src="../media/509b07e82b64d68c581b7cfb.mp3" aria-label="成功 sigh_07"></audio>
+<p>没有劫色已经不错了，大哥。哎，[sigh] 真是越来越不像话了，专找老弱妇孺来欺负。哎。[sigh]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气中透露出无奈与抱怨。他说道：“没有劫色已经不错了，大哥。”话音刚落，便发出一声叹气。接着，他语速加快，语气愈发不满地说道：“哎，真是越来越不像话了，专找老弱妇孺来欺负。”说完后，又发出一声叹气。）</p><p>中段唉声和结尾拖长呼气都很清楚。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">sigh_10 · 8.48 秒</div>
+<audio controls preload="none" src="../media/6f0d70ca1ab159779ea8eb94.mp3" aria-label="失败 sigh_10"></audio>
+<p>我从荃湾呢，一直听你叹气啊，现在都快到九龙了。[sigh]，今天碰见那个杀父仇人了，又弄掉几百块钱。什么？</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，略带沙哑，整体语速平稳，语气中透露出疲惫与无奈。他用平静而缓慢的语调说道：“我从荃湾呢，一直听你叹气啊，现在都快到九龙了。” 说话过程中，他发出一声叹气，声音低沉，仿佛积压了许久的情绪。随后，他的语气略显沉重，语速稍慢，继续说道：“今天碰上那杀父仇人了，又弄掉几百块钱。” 说到最后，他声音突然提高，语调上扬，带着明显的惊讶和难以置信，脱口而出：“什么？”）</p><p>台词里说了叹气，实际没有叹声。</p></details></div></div></section>
+<section id="singing"><h2>singing</h2><p class="muted"><strong>训练样本 12,296 条 · 第 13 / 94 名</strong></p><p class="muted">明确 5 · 存疑 1 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">singing_05 · 1.44 秒</div>
+<audio controls preload="none" src="../media/74a2b8807b9eabd20b51edfa.mp3" aria-label="成功 singing_05"></audio>
+<p>&lt;singing&gt;Together we&#x27;re glowing!&lt;/singing&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位音调偏高的女性，声音清亮，充满活力。她以唱歌的方式唱道：“Together we&#x27;re glowing!”）</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">singing_06 · 4.0 秒</div>
+<audio controls preload="none" src="../media/db72f407798a47678755e94e.mp3" aria-label="失败 singing_06"></audio>
+<p>&lt;singing&gt;这地方太渗人了。&lt;/singing&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（女子以偏高的音调、清亮略带颤抖的声音说道：“这地方太渗人了。”）</p><p>太瘆人了有夸张重读，但没有唱腔。</p></details></div></div></section>
+<section id="slurp"><h2>slurp</h2><p class="muted"><strong>训练样本 1,087 条 · 第 77 / 94 名</strong></p><p class="muted">明确 0 · 存疑 4 · 未辨出 6</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">slurp_09 · 8.32 秒</div>
+<audio controls preload="none" src="../media/3e8ab77e0594b66467c45bf6.mp3" aria-label="失败 slurp_09"></audio>
+<p>[slurp]老板，这碗清汤面有点淡，我能不能加点醋和辣子啊，不然真没味儿。</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语速平稳，语气平静。在说话前，先发出一声吸溜声，随后说道：“老板，这碗清汤面有点淡，我能不能加点醋和辣子啊，不然真没味儿。”）</p><p>末尾只有一声细嘶声。</p></details></div></div></section>
+<section id="sneeze"><h2>sneeze</h2><p class="muted"><strong>训练样本 5,209 条 · 第 34 / 94 名</strong></p><p class="muted">明确 7 · 存疑 2 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">sneeze_06 · 13.76 秒</div>
+<audio controls preload="none" src="../media/e516c1b377ac51b45780d4e4.mp3" aria-label="成功 sneeze_06"></audio>
+<p>[sneeze]！[sneeze]。啊。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音略带沙哑。他先是发出一声清亮的喷嚏，紧接着又打了一声喷嚏，随后开口说道：&quot;啊。&quot;）</p><p>开头有喷嚏，随后变成机械循环的嘿嘿声。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">sneeze_08 · 5.76 秒</div>
+<audio controls preload="none" src="../media/94fde7346f8711f7af333d30.mp3" aria-label="失败 sneeze_08"></audio>
+<p>才打扫完房间，怎么还是这么多灰尘？[sneeze]，真是白费功夫。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调中等偏低，声音清晰，略带疲惫感。他语气中透露出无奈与抱怨，语速平缓，句尾语调下沉。他说道：“才打扫完房间，怎么还是这么多灰尘？”话音刚落，他突然打了个喷嚏，随后语气更加沮丧，继续说道：“真是白费功夫。”）</p><p>吸气后提高音量说真是，没有喷嚏爆发声。</p></details></div></div></section>
+<section id="snicker"><h2>snicker</h2><p class="muted"><strong>训练样本 5,428 条 · 第 32 / 94 名</strong></p><p class="muted">明确 5 · 存疑 1 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">snicker_06 · 5.92 秒</div>
+<audio controls preload="none" src="../media/7545617592a057c01a90c6ba.mp3" aria-label="成功 snicker_06"></audio>
+<p>听说对着镜子微笑能变美，[snicker] 我只想知道能不能变瘦。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音清亮柔和。他用轻松随意的语气说道：“听说对着镜子微笑能变美，”话音刚落，发出一声窃笑，随后继续说道：“我只想知道能不能变瘦。”）</p><p>能变美后短促带气的哼笑。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">snicker_01 · 4.32 秒</div>
+<audio controls preload="none" src="../media/e093ef69a0121555f84d6295.mp3" aria-label="失败 snicker_01"></audio>
+<p>[snicker] Is this tie even straight anymore?</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑。他先发出一声窃笑，随后用略带调侃的语气说道：&quot;Is this tie even straight anymore?&quot;）</p><p>起头摩擦和吸鼻声，没有笑声。</p></details></div></div></section>
+<section id="sniff"><h2>sniff</h2><p class="muted"><strong>训练样本 9,680 条 · 第 21 / 94 名</strong></p><p class="muted">明确 2 · 存疑 2 · 未辨出 6</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">sniff_02 · 7.04 秒</div>
+<audio controls preload="none" src="../media/469759553420fbda07c8ddf3.mp3" aria-label="成功 sniff_02"></audio>
+<p>But then you&#x27;ll never take it off again. [sniff] [sniff] [sniff]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语速缓慢，语气平静。他轻声说道：“But then you&#x27;ll never take it off again.” 说完后，连续发出三声嗅闻声。）</p><p>音乐中冒出一声明显鼻吸，随后张口呼气。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">sniff_08 · 8.16 秒</div>
+<audio controls preload="none" src="../media/7a75a561dbe4fe87583955c8.mp3" aria-label="失败 sniff_08"></audio>
+<p>我帮你弄。[sniff]啥味啊？[sniff]煤气没关严呢？</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音柔和。她先用平静的语气说道：“我帮你弄。”随后发出一声嗅闻声，接着略带疑惑地问：“啥味啊？”又发出一声嗅闻声，最后语气转为肯定地说道：“煤气没关严呢。”）</p><p>两句耳语之间持续尖细背景音。</p></details></div></div></section>
+<section id="sniffle"><h2>sniffle</h2><p class="muted"><strong>训练样本 4,868 条 · 第 37 / 94 名</strong></p><p class="muted">明确 4 · 存疑 2 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">sniffle_03 · 4.96 秒</div>
+<audio controls preload="none" src="../media/e57567aafeb95d9ba352c46b.mp3" aria-label="成功 sniffle_03"></audio>
+<p>[sniffle] I&#x27;m fine, really. Did you say eight seconds?</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体音色浑厚。他吸了吸鼻子，随后用平静而略带勉强的语气说道：“I&#x27;m fine, really.” 语速缓慢，语气中似乎压抑着某种情绪。稍作停顿后，他声音略微提高，带着一丝不确定的疑问继续说道：“Did you say eight seconds?”）</p><p>两次鼻吸连在一起，第二次轻一些。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">sniffle_07 · 3.68 秒</div>
+<audio controls preload="none" src="../media/7fe89d3031dc8f731659f71f.mp3" aria-label="失败 sniffle_07"></audio>
+<p>完了，我这鼻子怎么回事 [sniffle] 估计是昨天着凉了。</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音略带沙哑，语速平缓，情绪平静。她说道：“完了，我这鼻子怎么回事。” 说话间，她吸了一声鼻子，随后继续说道：“估计是昨天着凉了。”）</p><p>全程平稳说话，没有抽鼻。</p></details></div></div></section>
+<section id="snore"><h2>snore</h2><p class="muted"><strong>训练样本 4,186 条 · 第 41 / 94 名</strong></p><p class="muted">明确 4 · 存疑 2 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">snore_08 · 5.28 秒</div>
+<audio controls preload="none" src="../media/376b24f533515347eb6197d7.mp3" aria-label="成功 snore_08"></audio>
+<p>我昨天晚上根本没睡好，他那个 [snore] 就跟打雷一样。</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，略带沙哑，整体语速平缓，语气中透露出明显的疲惫与无奈。他说道：“我昨天晚上根本没睡好，他那个”，话音刚落，便发出一声响亮的打鼾声，声音低沉而持续，如同雷鸣一般。随后，他继续说道：“就跟打雷一样。”）</p><p>他那个后面一段低沉颤动的呼噜声。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">snore_07 · 6.08 秒</div>
+<audio controls preload="none" src="../media/74f118c19363af38ebb74133.mp3" aria-label="失败 snore_07"></audio>
+<p>我跟你说，我爸看电视看着看着就能睡着，然后就开始 [snore]，声音还特大。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮柔和。她用轻松自然的语气说道：“我跟你说，我爸看电视看着看着就能睡着，然后就开始打鼾，声音还特大。”在说到“然后就开始”之后，她发出了一声响亮的打鼾声，声音持续了一小段时间，随后继续说道“声音还特大”。）</p><p>说到打鼾，实际没有鼾音。</p></details></div></div></section>
+<section id="snort"><h2>snort</h2><p class="muted"><strong>训练样本 1,021 条 · 第 80 / 94 名</strong></p><p class="muted">明确 1 · 存疑 6 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">snort_03 · 3.84 秒</div>
+<audio controls preload="none" src="../media/8632c28857408748a6255057.mp3" aria-label="成功 snort_03"></audio>
+<p>[snort] Okay, next</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，音色浑厚。他喷出一声鼻息，随后平静地说道：&quot;Okay, next&quot;。）</p><p>先有两声吸鼻，随后粗重鼻哼。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">snort_09 · 6.08 秒</div>
+<audio controls preload="none" src="../media/aa41238045df257794fdbab9.mp3" aria-label="失败 snort_09"></audio>
+<p>[snort]就你这半吊子水平，还想参加市里的比赛？做梦去吧！</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语气中带着明显的不屑与嘲讽。他先喷出一声鼻息，随后语气轻蔑地说道：“就你这半吊子水平，还想参加市里的比赛？做梦去吧！”）</p><p>嘲讽语调明显，没听见单独的鼻哼。</p></details></div></div></section>
+<section id="sob"><h2>sob</h2><p class="muted"><strong>训练样本 18,266 条 · 第 9 / 94 名</strong></p><p class="muted">明确 2 · 存疑 5 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">sob_07 · 8.16 秒</div>
+<audio controls preload="none" src="../media/bb518947eefdb092da0caca2.mp3" aria-label="成功 sob_07"></audio>
+<p>[sob]大师兄。[sob]你不要难过，凭师傅这身本事，不会出什么危险。[sob]</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，声音偏高，音色柔和，略带颤抖。她抽泣起来，声音哽咽，带着明显的悲伤情绪。她用颤抖的声音说道：“大师兄。”随后，她继续抽泣着，语速缓慢，语气中带着安慰和劝解，说道：“你不要难过，凭师傅这身本事，不会出什么危险。”）</p><p>大师兄后断续抽气，哭腔明显。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">sob_01 · 27.84 秒</div>
+<audio controls preload="none" src="../media/54c6b5ceb67ecbeb95650d83.mp3" aria-label="失败 sob_01"></audio>
+<p>What&#x27;s happening? [sob]</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，情绪激动。她带着哭腔说道：“What&#x27;s happening?” 说完后抽泣起来。）</p><p>女声之后转为低声哼唱，后段有尖锐失真。</p></details></div></div></section>
+<section id="spit"><h2>spit</h2><p class="muted"><strong>训练样本 1,302 条 · 第 72 / 94 名</strong></p><p class="muted">明确 0 · 存疑 2 · 未辨出 8</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">spit_04 · 3.68 秒</div>
+<audio controls preload="none" src="../media/0ce581d80cfae39b6cac4847.mp3" aria-label="失败 spit_04"></audio>
+<p>Watch out man [spit] you almost knocked me over!</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清晰，音调偏高，音色清亮。她语气中带着一丝惊讶和责备，语速平稳，句尾略带强调。说话人说道：“Watch out man”，随后发出一声啐声，紧接着语气加重，语速略微加快，带着明显的不满说道：“You almost knocked me over！”）</p><p>听到的是嘘声。</p></details></div></div></section>
+<section id="stuttering"><h2>stuttering</h2><p class="muted"><strong>训练样本 3,396 条 · 第 47 / 94 名</strong></p><p class="muted">明确 9 · 存疑 1 · 未辨出 0</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">stuttering_08 · 4.48 秒</div>
+<audio controls preload="none" src="../media/08933684fa1580fd5393a994.mp3" aria-label="成功 stuttering_08"></audio>
+<p>&lt;stuttering&gt;考、考试出、出分了，我、我这次肯定、肯定没、没问题！&lt;/stuttering&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音略带紧张感，整体清晰。他结结巴巴地说道：“考、考试出、出分了，我、我这次肯定、肯定没、没问题！”）</p><p>考、出、我和没都能听出卡顿重复。</p></details></div><div class="sample"><strong>失败</strong><p>本类 10 条中没有「未辨出」样本。</p></div></div></section>
+<section id="surprise-ah"><h2>surprise-ah</h2><p class="muted"><strong>训练样本 2,943 条 · 第 53 / 94 名</strong></p><p class="muted">明确 5 · 存疑 2 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">surprise-ah_06 · 5.12 秒</div>
+<audio controls preload="none" src="../media/2e2d8993e22cba232084123a.mp3" aria-label="成功 surprise-ah_06"></audio>
+<p>刚才出门太急，[surprise-ah] 坏了，我好像忘带钥匙了。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位青年女性，音调偏高，声音清亮柔和。她语气平稳地说道：“刚才出门太急，”话音刚落，突然发出一声清亮的“啊！”，随即语速加快，略带焦急地继续说：“坏了，我好像忘带钥匙了。”）</p><p>坏了前有突然拔高的啊。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">surprise-ah_01 · 1.6 秒</div>
+<audio controls preload="none" src="../media/fadadde45b498e7201fc67ec.mp3" aria-label="失败 surprise-ah_01"></audio>
+<p>[surprise-ah] My ring is gone!</p>
+<details><summary>剧本和听评备注</summary><p>（女子音调偏高，声音清亮。她先是发出一声突发的惊叹，随后略带焦急地说道：“My ring is gone!”）</p><p>惊叫着说戒指没了，缺少独立的啊。</p></details></div></div></section>
+<section id="surprise-oh"><h2>surprise-oh</h2><p class="muted"><strong>训练样本 8,580 条 · 第 24 / 94 名</strong></p><p class="muted">明确 5 · 存疑 4 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">surprise-oh_10 · 20.8 秒</div>
+<audio controls preload="none" src="../media/977f8e5993d0fe31a9f89fc0.mp3" aria-label="成功 surprise-oh_10"></audio>
+<p>米拉和卡尔还撞到了一起，跟那些灵活的老鼠比起来，它们实在是太慢了。这根本就没用，米拉有点泄气了，突然，附鼠抬起了它的屁股，不，不，[surprise-oh]，不，会捏住鼻子，卡尔大叫道…</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮，语速平稳，情绪较为平静。她说道：米拉和卡尔还撞到了一起，跟那些灵活的老鼠比起来，它们实在是太慢了。这根本就没用，米拉有点泄气了，突然，附鼠抬起了它的屁股，不，不，恍然大悟：哦！，不，会捏住鼻子，卡尔大叫道…）</p><p>恍然大悟后突然上扬的哦很突出。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">surprise-oh_01 · 8.32 秒</div>
+<audio controls preload="none" src="../media/705d2720c88568992e6784f1.mp3" aria-label="失败 surprise-oh_01"></audio>
+<p>Yes! No, [surprise-oh], that character scared me as a child! I mean, to be fair, I scare easily.</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音清亮，语速平稳，情绪轻松自然。接着说道：“Yes! No, ”惊讶地“哦”了一声。接着说道：“, that character scared me as a child! I mean, to be fair, I scare easily.”）</p><p>开头是 yes、no，没有独立 oh。</p></details></div></div></section>
+<section id="surprise-wow"><h2>surprise-wow</h2><p class="muted"><strong>训练样本 4,732 条 · 第 38 / 94 名</strong></p><p class="muted">明确 5 · 存疑 2 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">surprise-wow_08 · 12.0 秒</div>
+<audio controls preload="none" src="../media/3ae32c8ea3bac76a16d6b949.mp3" aria-label="成功 surprise-wow_08"></audio>
+<p>它到底遇到了什么好运气呢？有一天，大灰狼屋鲁走进午睡林，小猪们正在睡午觉呢。[surprise-wow]，这么多…</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位音色柔和、音调偏高的女性，语速平稳，语气平静。她用清晰而略带叙述感的声音说道：它到底遇到了什么好运气呢？有一天，大灰狼乌鲁走进午睡林，小猪们正在睡午觉呢。说到句尾时，声音中带着一丝惊讶，紧接着发出一声清亮的“哇！”，随后语气略带兴奋地继续说道：这么多……）</p><p>这么多前有气声拉长的哇。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">surprise-wow_07 · 3.52 秒</div>
+<audio controls preload="none" src="../media/6abf14308e22abfdcde4b0a0.mp3" aria-label="失败 surprise-wow_07"></audio>
+<p>整个广州的啊，我们丽湾的合伙人，我们联夜鸣理总的人后呢昨天把这个状态录了个视频也特别的好这接名片真的是卧虎藏龙好，各位，那么这就是我所说的合格的运营商的奖励。那各位再把维度拔高一下，再试想一下，你假说你是运营中心的话，请问你怎么来看待这件事情。你突然发现，[surprise-wow]！</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是中年男性，声音低沉浑厚，语速平稳，表达清晰。他以沉稳而略带热情的语气讲述内容，情绪较为积极，语调在强调重点时略有上扬。在说到结尾处，他突然发出一声清亮的惊叹，语气中带着明显的惊讶与赞叹。）</p><p>低沉啊、呃声，没听到哇。</p></details></div></div></section>
+<section id="surprise-yo"><h2>surprise-yo</h2><p class="muted"><strong>训练样本 1,213 条 · 第 74 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">surprise-yo_08 · 3.04 秒</div>
+<audio controls preload="none" src="../media/cb16ed4812767998baed135a.mp3" aria-label="成功 surprise-yo_08"></audio>
+<p>老陈，[surprise-yo]几年没见了？</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音，音调偏高，音色清亮柔和。她略带惊讶地说道：“老陈，哟，几年没见了？”）</p><p>老陈后有一声明亮的哟。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">surprise-yo_09 · 3.36 秒</div>
+<audio controls preload="none" src="../media/5a5f89ce3ef3fda494fa0473.mp3" aria-label="失败 surprise-yo_09"></audio>
+<p>没看错吧，真是老李这铁公鸡请的客啊？[surprise-yo]</p>
+<details><summary>剧本和听评备注</summary><p>（男子是中年男性，声音低沉浑厚，整体清晰。他用略带惊讶的语气说道：“没看错吧，真是老李这铁公鸡请的客啊？”话音刚落，他发出一声清脆的“哟！”，语气中充满了意外与难以置信。）</p><p>直接从没看错吧开始，无哟。</p></details></div></div></section>
+<section id="swallow"><h2>swallow</h2><p class="muted"><strong>训练样本 3,881 条 · 第 45 / 94 名</strong></p><p class="muted">明确 1 · 存疑 4 · 未辨出 5</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">swallow_03 · 5.12 秒</div>
+<audio controls preload="none" src="../media/650385acddbc66e300be398d.mp3" aria-label="成功 swallow_03"></audio>
+<p>A nervous actor on the bridge... wait [swallow] the bus stop is this way</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏高，声音略带紧张感，整体清晰。他用略显急促的语速说道：“A nervous actor on the bridge... wait”，在“wait”之后，他发出一声吞咽声，随后语速放缓，语气变得低沉，继续说道：“The bus stop is this way。”）</p><p>bridge 后喉部咕咚一响。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">swallow_07 · 7.52 秒</div>
+<audio controls preload="none" src="../media/e507e0045d9b13b0d966591f.mp3" aria-label="失败 swallow_07"></audio>
+<p>我真的没有骗你[swallow]..这是最后一次...这绝对能帮你</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音偏高，音色清亮，略带紧张。她用急切而恳求的语气说道：“我真的没有骗你。”随后，她吞咽了一下，接着语气稍缓，但依然带着一丝不安地说道：“这是最后一次。”稍作停顿后，她声音提高，带着强烈的决心和急切感继续说道：“这绝对能帮你。”）</p><p>两次张口喘气，缺少吞咽的喉音。</p></details></div></div></section>
+<section id="teeth_chattering"><h2>teeth_chattering</h2><p class="muted"><strong>训练样本 914 条 · 第 84 / 94 名</strong></p><p class="muted">明确 0 · 存疑 1 · 未辨出 9</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">teeth_chattering_10 · 7.84 秒</div>
+<audio controls preload="none" src="../media/e63a1eb20a979302afe14d46.mp3" aria-label="失败 teeth_chattering_10"></audio>
+<p>快快给我拿条毛巾，这水也太冰了！[teeth_chattering]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语气急促。他气喘吁吁地说道：“快快给我拿条毛巾，这水也太冰了！”说完后，牙齿发出一阵打颤声。）</p><p>有规律地喘气和呻吟，无牙齿打颤声。</p></details></div></div></section>
+<section id="teeth_grinding"><h2>teeth_grinding</h2><p class="muted"><strong>训练样本 780 条 · 第 93 / 94 名</strong></p><p class="muted">明确 0 · 存疑 0 · 未辨出 10</p><div class="pair"><div class="sample"><strong>成功</strong><p>本类 10 条中没有「明确」样本。</p></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">teeth_grinding_10 · 3.04 秒</div>
+<audio controls preload="none" src="../media/89d868b4178c7bcd022f0312.mp3" aria-label="失败 teeth_grinding_10"></audio>
+<p>走着瞧[teeth_grinding]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，音色浑厚，语气中带着明显的威胁意味。他缓缓说道：“走着瞧。”话音刚落，便发出一声清晰的磨牙声。）</p><p>说走着瞧前后是鼻哼和喷气声。</p></details></div></div></section>
+<section id="throat_clearing"><h2>throat_clearing</h2><p class="muted"><strong>训练样本 11,389 条 · 第 16 / 94 名</strong></p><p class="muted">明确 4 · 存疑 2 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">throat_clearing_07 · 6.56 秒</div>
+<audio controls preload="none" src="../media/b1331de3185ee0eeb6add1e5.mp3" aria-label="成功 throat_clearing_07"></audio>
+<p>偶尔和家人一起去吃晚吃饭，[throat_clearing]让人觉得很温馨。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，声音清晰，音调适中，语速平缓，语气自然。他说道：偶尔和家人一起去吃晚吃饭，清了清嗓子，让人觉得很温馨。）</p><p>吃晚饭后先清嗓，接着念出清了清嗓子。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">throat_clearing_08 · 1.92 秒</div>
+<audio controls preload="none" src="../media/0b5c7c84347e021c5e823d0a.mp3" aria-label="失败 throat_clearing_08"></audio>
+<p>在如此严肃的场合，他突然笑出声，然后立刻用一声 [throat_clearing] 来掩饰尴尬。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮柔和。在如此严肃的场合，她突然笑出声，然后立刻用一声清嗓子来掩饰尴尬。）</p><p>一串咯咯笑。</p></details></div></div></section>
+<section id="tongue_fluttering"><h2>tongue_fluttering</h2><p class="muted"><strong>训练样本 906 条 · 第 85 / 94 名</strong></p><p class="muted">明确 1 · 存疑 3 · 未辨出 6</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">tongue_fluttering_07 · 6.56 秒</div>
+<audio controls preload="none" src="../media/be767309917feacf04be1b66.mp3" aria-label="成功 tongue_fluttering_07"></audio>
+<p>抓不到我，[tongue_fluttering]笨老哥！</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是年轻女性，音调偏高，声音清亮活泼。她带着明显的得意和戏谑情绪，语速轻快，语气中充满挑衅。她先喊出“抓不到我”，随后在说话过程中发出一连串快速的“略略略略略”声，表现出得意洋洋的笑声。接着，她用略带嘲讽的语气说出“笨老哥”。）</p><p>抓不到我后极快的略略略，带做鬼脸般的逗弄感。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">tongue_fluttering_03 · 59.2 秒</div>
+<audio controls preload="none" src="../media/4ce7b2346b1e0e7bfe2789f3.mp3" aria-label="失败 tongue_fluttering_03"></audio>
+<p>[tongue_fluttering]Catch me if you can!</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是音调偏高的年轻女性，声音清亮活泼。她开口前发出一阵快速的舌打滚声，随后带着俏皮的语气说道：“Catch me if you can!”）</p><p>喊话后大段很轻的断续底噪。</p></details></div></div></section>
+<section id="trembling"><h2>trembling</h2><p class="muted"><strong>训练样本 3,311 条 · 第 48 / 94 名</strong></p><p class="muted">明确 3 · 存疑 3 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">trembling_08 · 4.48 秒</div>
+<audio controls preload="none" src="../media/f498b69960132da25811b3a2.mp3" aria-label="成功 trembling_08"></audio>
+<p>&lt;trembling&gt;红灯了，你怎么还往外冲啊！&lt;/trembling&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（女子声音颤抖着说道：“红灯了，你怎么还往外冲啊！”）</p><p>红灯了和往外冲啊都有带哭腔的颤音。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">trembling_03 · 3.36 秒</div>
+<audio controls preload="none" src="../media/4f1d7d5ca8dd93559c653d85.mp3" aria-label="失败 trembling_03"></audio>
+<p>&lt;trembling&gt;It&#x27;ll move now. It will move now. It&#x27;ll move!&lt;/trembling&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，音色略带沙哑，整体清晰。他声音颤抖着说道：“It&#x27;ll move now. It will move now. It&#x27;ll move!”）</p><p>重复说三遍，逐渐加大音量，音高平稳。</p></details></div></div></section>
+<section id="tsk"><h2>tsk</h2><p class="muted"><strong>训练样本 5,066 条 · 第 36 / 94 名</strong></p><p class="muted">明确 5 · 存疑 2 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">tsk_06 · 3.52 秒</div>
+<audio controls preload="none" src="../media/48bd6c3822ef77ca1a0d790a.mp3" aria-label="成功 tsk_06"></audio>
+<p>出门又忘带钥匙了，[tsk] 这脑子真是没救了。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音清晰，略带无奈。他用平静的语气说道：“出门又忘带钥匙了，”随后发出一声啧声，接着语气中带着自嘲的意味继续说道：“这脑子真是没救了。”）</p><p>忘带钥匙后有清脆单次咂舌。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">tsk_02 · 1.92 秒</div>
+<audio controls preload="none" src="../media/5a7e120d0ca56b05d75f9aea.mp3" aria-label="失败 tsk_02"></audio>
+<p>[tsk] Yeah.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，音色浑厚。说话人发出一声啧声，随后说道：&quot;Yeah.&quot;）</p><p>响亮的喷鼻声。</p></details></div></div></section>
+<section id="vomit"><h2>vomit</h2><p class="muted"><strong>训练样本 830 条 · 第 90 / 94 名</strong></p><p class="muted">明确 1 · 存疑 6 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">vomit_06 · 5.28 秒</div>
+<audio controls preload="none" src="../media/386128b82ef2fe1aa2ae29d4.mp3" aria-label="成功 vomit_06"></audio>
+<p>那个人今天穿的哎哟[vomit]吃错东西了，我晚点再打给你吧</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑。他语气平静地说道：“那个人今天穿的哎哟”，话音未落，突然发出一声真实的呕吐声，随即语气变得虚弱，语速缓慢地补充道：“吃错东西了，我晚点再打给你吧。”）</p><p>哎哟后喉头突然用力发出呕声。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">vomit_03 · 4.16 秒</div>
+<audio controls preload="none" src="../media/66f1f01041f7449bb5f43b47.mp3" aria-label="失败 vomit_03"></audio>
+<p>[vomit] oh... those lilies must be rotten</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑。他先是发出一声呕吐声，随后语气中带着明显的厌恶和不适，缓缓说道：&quot;Oh... those lilies must be rotten。&quot;）</p><p>拖长哦，接着带着痛苦语气说话。</p></details></div></div></section>
+<section id="wail"><h2>wail</h2><p class="muted"><strong>训练样本 4,168 条 · 第 42 / 94 名</strong></p><p class="muted">明确 4 · 存疑 4 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">wail_04 · 4.64 秒</div>
+<audio controls preload="none" src="../media/1ba4c39e9d33eb34ad8280c4.mp3" aria-label="成功 wail_04"></audio>
+<p>[wail]I wanna go home now!</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是儿童，音调偏高，音色清亮。在说话前，先发出一声哀号。随后，用带着哭腔的声音说道：“I wanna go home now!”）</p><p>开头小孩拖长哭喊，随后说要回家。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">wail_08 · 5.92 秒</div>
+<audio controls preload="none" src="../media/7fcb6d32bce6c8ee37241124.mp3" aria-label="失败 wail_08"></audio>
+<p>你老是在这里捣乱。爸爸！[wail]爸爸！出去[wail]出去。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏高，声音清亮，情绪激动。她用急促而高亢的语调说道：“你老是在这里捣乱。”话音未落，便发出一声哀号，紧接着带着哭腔喊道：“爸爸！爸爸！”随后再次发出哀号，声音颤抖着喊出：“出去！出去！”）</p><p>大声训斥，背景嘈杂，没有拖长哭号。</p></details></div></div></section>
+<section id="whimper"><h2>whimper</h2><p class="muted"><strong>训练样本 3,290 条 · 第 49 / 94 名</strong></p><p class="muted">明确 4 · 存疑 3 · 未辨出 3</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">whimper_08 · 16.32 秒</div>
+<audio controls preload="none" src="../media/13c6c3bfad7949353c202c90.mp3" aria-label="成功 whimper_08"></audio>
+<p>只剩下沉默的陪伴[whimper]，无法诉说我的心声。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年男性，音调偏低，声音低沉而柔和。他用缓慢而平静的语速说道：只剩下沉默的陪伴。在说完这句话后，他发出了一声压抑的呜咽。随后，他继续用低沉且略带哽咽的声音说道：无法诉说我的心声。）</p><p>陪伴后连续短促低声呜咽，混着气音。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">whimper_03 · 4.48 秒</div>
+<audio controls preload="none" src="../media/e6aba9887951a855a53eab6a.mp3" aria-label="失败 whimper_03"></audio>
+<p>Can you... [whimper] please loosen the bandage? It&#x27;s too tight.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，气息不稳。他用虚弱而急切的语气说道：“Can you...” 话音未落，便发出一声压抑的呜咽，随后继续请求道：“please loosen the bandage? It&#x27;s too tight.”）</p></details></div></div></section>
+<section id="whine"><h2>whine</h2><p class="muted"><strong>训练样本 1,324 条 · 第 71 / 94 名</strong></p><p class="muted">明确 6 · 存疑 2 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">whine_01 · 2.24 秒</div>
+<audio controls preload="none" src="../media/5457622023e33e1f31a923b5.mp3" aria-label="成功 whine_01"></audio>
+<p>[whine] I wanna touch it!</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是年幼的儿童，音调偏高，音色清亮。说话人带着哀鸣式的抱怨语气说道：“I wanna touch it!”）</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">whine_09 · 32.8 秒</div>
+<audio controls preload="none" src="../media/624d1b39dd0677b037f4c31a.mp3" aria-label="失败 whine_09"></audio>
+<p>[whine]老婆！</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，情绪激动。他先是发出一声哀鸣，随后带着哭腔喊道：&quot;老婆！&quot;）</p><p>喊叫后是长时间失真鸣响，音调逐渐变尖。</p></details></div></div></section>
+<section id="whispering"><h2>whispering</h2><p class="muted"><strong>训练样本 11,735 条 · 第 15 / 94 名</strong></p><p class="muted">明确 7 · 存疑 1 · 未辨出 2</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">whispering_07 · 6.72 秒</div>
+<audio controls preload="none" src="../media/3165fa5f53dbd257159eb55e.mp3" aria-label="成功 whispering_07"></audio>
+<p>&lt;whispering&gt;这层怎么有光？刚才我明明关了所有灯。&lt;/whispering&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，整体音色偏暗。他用耳语般轻声说道：“这层怎么有光？刚才我明明关了所有灯。”）</p><p>这层怎么有光用压低的气声，后一句逐步变响。</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">whispering_02 · 12.16 秒</div>
+<audio controls preload="none" src="../media/14437dc77ee2be0f59a52416.mp3" aria-label="失败 whispering_02"></audio>
+<p>&lt;whispering&gt;Actually, it&#x27;s a very big deal. If word gets out that a beast from Berry Bog is haunting the Fright Fall Fun Fair, it could cause a city-wide panic! So the most important thing right now is that we don&#x27;t tell anyberry else, until we have more information.&lt;/whispering&gt;</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是一位年轻女性，音调偏高，声音清亮，整体表达清晰。她以耳语般轻声的方式说道：“Actually, it&#x27;s a very big deal. If word gets out that a beast from Berry Bog is haunting the Fright Fall Fun Fair, it could cause a city-wide panic! So the most important thing right now is that we don&#x27;t tell anyberry else, until we have more information.”）</p><p>快速清亮的正常发声，气声很少。</p></details></div></div></section>
+<section id="whistle"><h2>whistle</h2><p class="muted"><strong>训练样本 6,099 条 · 第 30 / 94 名</strong></p><p class="muted">明确 5 · 存疑 1 · 未辨出 4</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">whistle_01 · 6.24 秒</div>
+<audio controls preload="none" src="../media/706c33aa6bfbaafff5ba4db9.mp3" aria-label="成功 whistle_01"></audio>
+<p>Hey buddy, come back here, time to go home. [whistle]</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，语速平缓，语气中带着一丝温和的催促。他说道：“Hey buddy, come back here, time to go home.” 说完后，吹了一声口哨。）</p><p>回家后两声口哨，第二声下滑</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">whistle_07 · 3.2 秒</div>
+<audio controls preload="none" src="../media/3da96fe8152b24c6a37525e9.mp3" aria-label="失败 whistle_07"></audio>
+<p>哎[whistle]都机灵点啊，快，快回防！别让他过去！</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉浑厚，语气急促。他先发出一声短促的呼喊，随即吹了一声口哨，接着快速地说道：“都机灵点啊，快，快回防！别让他过去！”）</p><p>直接念唰</p></details></div></div></section>
+<section id="yawn"><h2>yawn</h2><p class="muted"><strong>训练样本 5,269 条 · 第 33 / 94 名</strong></p><p class="muted">明确 6 · 存疑 3 · 未辨出 1</p><div class="pair"><div class="sample"><strong>成功 · 明确</strong><div class="muted">yawn_04 · 3.68 秒</div>
+<audio controls preload="none" src="../media/b0e70e605dd580fc38e8eebe.mp3" aria-label="成功 yawn_04"></audio>
+<p>I think I&#x27;m gonna have to [yawn] call it a night soon.</p>
+<details><summary>剧本和听评备注</summary><p>（男子声音低沉，略带沙哑，语速缓慢，语气疲惫。他用低沉而缓慢的声音说道：“I think I&#x27;m gonna have to”，随后发出一声打哈欠，接着继续说道：“call it a night soon.”）</p><p>吸气后拖长啊声，带明显哈欠腔</p></details></div><div class="sample"><strong>失败 · 未辨出</strong><div class="muted">yawn_08 · 4.32 秒</div>
+<audio controls preload="none" src="../media/ea65f55aa54d427ed236e06b.mp3" aria-label="失败 yawn_08"></audio>
+<p>你小点声，孩子刚睡着[yawn] 我也得赶紧眯一会儿了。</p>
+<details><summary>剧本和听评备注</summary><p>（说话人是青年女性，音调偏低，声音柔和，略带疲惫感。她用轻柔而平静的声音说道：“你小点声，孩子刚睡着。” 话音刚落，她发出一声打哈欠，随后语气更加放松，语速缓慢地继续说道：“我也得赶紧眯一会儿了。”）</p><p>连续说话没有哈欠</p></details></div></div></section></main>
+<script>
+const category = document.querySelector('#category');
+category.onchange = () => {if (category.value) location.hash = category.value;};
+let playing;
+document.addEventListener('play',event=>{
+    if(playing && playing!==event.target) playing.pause();
+    playing=event.target;
+},true);
+</script></html>

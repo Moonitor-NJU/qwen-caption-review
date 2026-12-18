@@ -1,0 +1,282 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>VoxCPM2 NVV 实验配置</title><style>body{max-width:1040px;margin:auto;padding:24px;background:#f4f7f5;color:#193438;font:16px/1.65 system-ui,sans-serif}table{background:white;border-collapse:collapse;width:100%}th,td{border:1px solid #d2e1db;padding:8px;text-align:left}th{background:#e6f0eb}a{color:#09695d}</style><main><h1>VoxCPM2 NVV 实验配置与试听</h1>
+<p><a href="index.html">打开试听总页</a> · <a href="overfit/listen.html">普通过拟合</a> · <a href="weighted/index.html">事件区域加权</a></p>
+<h2>实验问题</h2>
+<p>全量剧本续训后，磨牙、咀嚼、鼓掌等事件仍较难辨认。小样本实验检查模型反复训练同一批数据后能否复现目标事件。以训练内试听判断复现能力，以独立验证试听观察迁移效果。加权实验检查提高事件区间的损失权重能否带来额外改善。</p>
+<h2>全量剧本续训</h2>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>第一轮</th>
+<th>第二轮</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td>Track2 新体系续训最终步 73,337</td>
+<td>第一轮最终步 73,304，保留 AdamW 优化器状态</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>586,431 条，经清洗的剧本式训练清单</td>
+<td>同一训练清单</td>
+</tr>
+<tr>
+<td>输入</td>
+<td>中文剧本式 instruction 包含声音描述、NVV 和完整台词，独立正文留空</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>更新范围</td>
+<td>冻结 AudioVAE，更新 VoxCPM2 主体</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>训练量</td>
+<td>1 轮，73,304 步，全局 batch 8</td>
+<td>再跑 1 轮，73,304 步，全局 batch 8</td>
+</tr>
+<tr>
+<td>学习率</td>
+<td>峰值 2e-6，预热 733 步，余弦衰减</td>
+<td>峰值 1e-6，重新预热 200 步，余弦衰减</td>
+</tr>
+</tbody>
+</table>
+<p>封存集听评使用相同的 940 条样本，94 类各 10 条。两轮用相同剧本、seed 42、CFG 2、扩散 10 步，未提供参考语音。第一轮明确 346/940（36.8%），第二轮 373/940（39.7%）。其他独立事件的明确数从 154/580 升至 190/580。第一轮沿用历史听评，两轮听评方法有差异。网页置顶提供 5 条代表样例。</p>
+<h2>120 条小样本实验</h2>
+<table>
+<thead>
+<tr>
+<th>标签</th>
+<th style="text-align: right;">训练</th>
+<th style="text-align: right;">独立验证</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cough 咳嗽</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>laugh 笑声</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>applause 群体鼓掌</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>clap 零星拍手</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>chew 咀嚼</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>teeth_grinding 磨牙</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">24</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>设置</th>
+<th>普通过拟合</th>
+<th>事件区域加权</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td>全量剧本续训第二轮最终步 73,304</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>数据和输入</td>
+<td>上表划分，单目标标签，剧本式 instruction，独立正文留空</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>更新范围</td>
+<td>冻结 AudioVAE，更新主模型</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>训练规模</td>
+<td>4 卡，每卡 batch 1，累积 1，全局 batch 4，20 轮／600 步</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>优化器和调度</td>
+<td>新建 AdamW，峰值 5e-6，预热 30 步后余弦衰减，weight decay 0.01，梯度裁剪 1.0</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>损失</td>
+<td>扩散损失和判停损失外层系数各 1.0</td>
+<td>82/120 条有事件区间，区间内相对权重 3，单样本内归一化，仅修改扩散损失</td>
+</tr>
+<tr>
+<td>其他</td>
+<td>训练采样率 16 kHz，训练种子和数据种子均为 42，开启 activation checkpointing</td>
+<td>同左</td>
+</tr>
+<tr>
+<td>配对推理</td>
+<td>seed 42，CFG 2，扩散 10 步，max_len 512，未提供参考语音</td>
+<td>同左</td>
+</tr>
+</tbody>
+</table>
+<p>每类抽 4 条训练样本，再加 4 条独立验证样本，共 48 组。普通训练页面每组有原音、全量第二轮、普通 20 轮三路。加权页面增加加权 20 轮作为第四路。</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">全量第二轮起点</th>
+<th style="text-align: right;">普通 20 轮</th>
+<th style="text-align: right;">加权 20 轮</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>训练内目标明确，原音可辨的 16 条</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">尚无完整听评</td>
+</tr>
+<tr>
+<td>验证集目标明确，原音可辨的 19 条</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">尚无完整听评</td>
+</tr>
+<tr>
+<td>验证总损失</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1.003606</td>
+<td style="text-align: right;">1.002373</td>
+</tr>
+<tr>
+<td>验证终点召回</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">41.67%</td>
+<td style="text-align: right;">41.67%</td>
+</tr>
+<tr>
+<td>生成时长超过 20 秒</td>
+<td style="text-align: right;">3/48</td>
+<td style="text-align: right;">5/48</td>
+<td style="text-align: right;">10/48</td>
+</tr>
+</tbody>
+</table>
+<p>普通训练的困难类新增 3 条明确命中，均为群体鼓掌。训练内的 4 条零星拍手原音均难以确认，未计入可评样本。时长统计用于定位异常，加权版本的事件命中仍需听评。</p>
+<h2>九类口腔 NVV 专项</h2>
+<p>最新核对的 10 轮任务在 node39 的 4 张 A6000 上跑到第 2,030/26,040 步，约为首轮的 78%。本次检查时尚无生成试听结果。</p>
+<table>
+<thead>
+<tr>
+<th>配置</th>
+<th>取值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起点</td>
+<td>全量剧本续训第二轮最终步 73,304</td>
+</tr>
+<tr>
+<td>数据</td>
+<td>10,416 条，按九个目标标签筛选，可共现，当前配置未指定独立验证清单</td>
+</tr>
+<tr>
+<td>Batch</td>
+<td>每卡 1，累积 1，全局 4</td>
+</tr>
+<tr>
+<td>步数</td>
+<td>每轮 2,604 步，10 轮计划 26,040 步</td>
+</tr>
+<tr>
+<td>学习率</td>
+<td>峰值 5e-6，预热 30 步</td>
+</tr>
+<tr>
+<td>种子</td>
+<td>训练和数据种子均为 42</td>
+</tr>
+<tr>
+<td>断点计划</td>
+<td>第一轮第 2,604 步保存权重。现有切八卡脚本会从该权重起跑并重新初始化优化器，属于待执行方案</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>目标标签</th>
+<th style="text-align: right;">命中条数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chew</td>
+<td style="text-align: right;">1,830</td>
+</tr>
+<tr>
+<td>kiss</td>
+<td style="text-align: right;">1,585</td>
+</tr>
+<tr>
+<td>mock_kiss</td>
+<td style="text-align: right;">1,523</td>
+</tr>
+<tr>
+<td>spit</td>
+<td style="text-align: right;">1,322</td>
+</tr>
+<tr>
+<td>slurp</td>
+<td style="text-align: right;">1,127</td>
+</tr>
+<tr>
+<td>lip_trill</td>
+<td style="text-align: right;">971</td>
+</tr>
+<tr>
+<td>teeth_chattering</td>
+<td style="text-align: right;">924</td>
+</tr>
+<tr>
+<td>raspberry</td>
+<td style="text-align: right;">887</td>
+</tr>
+<tr>
+<td>lick</td>
+<td style="text-align: right;">782</td>
+</tr>
+</tbody>
+</table>
+<p>各标签按出现的训练样本计数，同一条可计入多个标签。</p>
+<h2>沟通时建议确认的配置</h2>
+<ol>
+<li>专项训练的独立验证如何划分，训练内复现和新样本迁移是否沿用相同的听评标准。</li>
+<li>下一组对照要固定哪些变量，重点区分输入形式、事件采样及损失权重各自的效果。</li>
+<li>切换 GPU 数时是否保持全局 batch，优化器和调度器如何衔接，避免把配置变化混入轮次比较。</li>
+</ol></main></html>
