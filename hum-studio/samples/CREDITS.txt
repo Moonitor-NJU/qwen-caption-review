@@ -1,0 +1,13 @@
+Source: https://github.com/nbrosowsky/tonejs-instruments
+Sample editing and normalization by Nick Brosowsky. MP3 subset, unchanged.
+https://github.com/nbrosowsky/tonejs-instruments/blob/master/sample-source-info.txt
+Piano, flute, contrabass: VSO2 / Versilian Studios
+Electric bass: Karoryfer
+Nylon guitar: quartertone, Freesound 11573 classicalguitar-multisampled
+
+Acoustic guitar: University of Iowa
+Electric guitar and saxophone: Karoryfer
+French horn, pipe organ, harp, violin and xylophone: VSO2 / Versilian Studios
+Samples distributed by Nick Brosowsky under CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+Audio files unchanged. Lead-in silence is shortened in memory during playback.
